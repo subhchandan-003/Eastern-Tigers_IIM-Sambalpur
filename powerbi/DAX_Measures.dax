@@ -1,0 +1,189 @@
+// ================================================================
+// INSIGHTIFY — Power BI DAX Measures
+// ================================================================
+// Import these measures into the Fact_Restaurants table in Power BI.
+// Go to: Table Tools → New Measure → paste each measure.
+// ================================================================
+
+
+// ─── KPI MEASURES ───────────────────────────────────────────────
+
+Total Restaurants = 
+    COUNTROWS('Fact_Restaurants')
+
+Average Rating = 
+    AVERAGE('Fact_Restaurants'[rating])
+
+Average Cost for Two = 
+    AVERAGE('Fact_Restaurants'[cost_for_two])
+
+Total Votes = 
+    SUM('Fact_Restaurants'[num_votes])
+
+Average Votes = 
+    AVERAGE('Fact_Restaurants'[num_votes])
+
+Online Order % = 
+    DIVIDE(
+        CALCULATE(COUNTROWS('Fact_Restaurants'), 'Fact_Restaurants'[online_order] = "Yes"),
+        COUNTROWS('Fact_Restaurants'),
+        0
+    ) * 100
+
+Table Booking % = 
+    DIVIDE(
+        CALCULATE(COUNTROWS('Fact_Restaurants'), 'Fact_Restaurants'[table_booking] = "Yes"),
+        COUNTROWS('Fact_Restaurants'),
+        0
+    ) * 100
+
+High Rated % = 
+    DIVIDE(
+        CALCULATE(COUNTROWS('Fact_Restaurants'), 'Fact_Restaurants'[high_rated] = TRUE()),
+        COUNTROWS('Fact_Restaurants'),
+        0
+    ) * 100
+
+Multi Cuisine % = 
+    DIVIDE(
+        CALCULATE(COUNTROWS('Fact_Restaurants'), 'Fact_Restaurants'[multi_cuisine] = TRUE()),
+        COUNTROWS('Fact_Restaurants'),
+        0
+    ) * 100
+
+
+// ─── MARKET & PRICING MEASURES ─────────────────────────────────
+
+Median Cost = 
+    MEDIAN('Fact_Restaurants'[cost_for_two])
+
+Min Cost = 
+    MIN('Fact_Restaurants'[cost_for_two])
+
+Max Cost = 
+    MAX('Fact_Restaurants'[cost_for_two])
+
+Cost Std Dev = 
+    STDEV.P('Fact_Restaurants'[cost_for_two])
+
+Online Avg Cost = 
+    CALCULATE(
+        AVERAGE('Fact_Restaurants'[cost_for_two]),
+        'Fact_Restaurants'[online_order] = "Yes"
+    )
+
+Non-Online Avg Cost = 
+    CALCULATE(
+        AVERAGE('Fact_Restaurants'[cost_for_two]),
+        'Fact_Restaurants'[online_order] = "No"
+    )
+
+Cost Premium (Online vs Non-Online) = 
+    [Online Avg Cost] - [Non-Online Avg Cost]
+
+
+// ─── POPULARITY MEASURES ───────────────────────────────────────
+
+Median Rating = 
+    MEDIAN('Fact_Restaurants'[rating])
+
+Rating Std Dev = 
+    STDEV.P('Fact_Restaurants'[rating])
+
+Min Rating = 
+    MIN('Fact_Restaurants'[rating])
+
+Max Rating = 
+    MAX('Fact_Restaurants'[rating])
+
+Rating Range = 
+    [Max Rating] - [Min Rating]
+
+High Rated Count = 
+    CALCULATE(
+        COUNTROWS('Fact_Restaurants'),
+        'Fact_Restaurants'[high_rated] = TRUE()
+    )
+
+Votes per Restaurant = 
+    DIVIDE([Total Votes], [Total Restaurants], 0)
+
+
+// ─── GEOGRAPHICAL MEASURES ─────────────────────────────────────
+
+Unique Locations = 
+    DISTINCTCOUNT('Fact_Restaurants'[location])
+
+Unique Restaurant Types = 
+    DISTINCTCOUNT('Fact_Restaurants'[restaurant_type])
+
+Unique Service Types = 
+    DISTINCTCOUNT('Fact_Restaurants'[service_type])
+
+Location High Rated % = 
+    DIVIDE(
+        CALCULATE(COUNTROWS('Fact_Restaurants'), 'Fact_Restaurants'[high_rated] = TRUE()),
+        COUNTROWS('Fact_Restaurants'),
+        0
+    ) * 100
+
+
+// ─── OPERATIONAL MEASURES ──────────────────────────────────────
+
+Booking Avg Votes = 
+    CALCULATE(
+        AVERAGE('Fact_Restaurants'[num_votes]),
+        'Fact_Restaurants'[table_booking] = "Yes"
+    )
+
+Non-Booking Avg Votes = 
+    CALCULATE(
+        AVERAGE('Fact_Restaurants'[num_votes]),
+        'Fact_Restaurants'[online_order] = "No"
+    )
+
+Booking Engagement Lift = 
+    DIVIDE([Booking Avg Votes], [Non-Booking Avg Votes], 0) - 1
+
+
+// ─── CONDITIONAL FORMATTING MEASURES ───────────────────────────
+
+Rating Color = 
+    SWITCH(
+        TRUE(),
+        [Average Rating] >= 4.5, "#2EC4B6",
+        [Average Rating] >= 4.0, "#4ECDC4",
+        [Average Rating] >= 3.0, "#F4A261",
+        "#E76F51"
+    )
+
+Rating Star Display = 
+    VAR _rating = [Average Rating]
+    RETURN
+        REPT("★", ROUND(_rating, 0)) & REPT("☆", 5 - ROUND(_rating, 0))
+
+
+// ─── DYNAMIC TITLE MEASURES ────────────────────────────────────
+
+Dashboard Title = 
+    VAR _loc = IF(ISFILTERED('Fact_Restaurants'[location]), 
+        SELECTEDVALUE('Fact_Restaurants'[location], "Multiple Locations"),
+        "All Locations")
+    VAR _type = IF(ISFILTERED('Fact_Restaurants'[restaurant_type]),
+        SELECTEDVALUE('Fact_Restaurants'[restaurant_type], "Multiple Types"),
+        "All Types")
+    RETURN
+        "Insightify Analytics  |  " & _loc & "  |  " & _type
+
+Active Filters Description = 
+    VAR _loc = IF(ISFILTERED('Fact_Restaurants'[location]),
+        "Location: " & SELECTEDVALUE('Fact_Restaurants'[location], CONCATENATEX(VALUES('Fact_Restaurants'[location]), 'Fact_Restaurants'[location], ", ")),
+        "All Locations")
+    VAR _online = IF(ISFILTERED('Fact_Restaurants'[online_order]),
+        " | Online: " & SELECTEDVALUE('Fact_Restaurants'[online_order]),
+        "")
+    VAR _booking = IF(ISFILTERED('Fact_Restaurants'[table_booking]),
+        " | Booking: " & SELECTEDVALUE('Fact_Restaurants'[table_booking]),
+        "")
+    RETURN
+        _loc & _online & _booking

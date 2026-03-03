@@ -1,0 +1,9 @@
+location,restaurant_count,avg_rating,avg_cost,total_votes,high_rated_count,online_order_count,high_rated_pct,online_order_pct
+HSR Layout,95,3.55,1490.53,153672,41,40,43.2,42.1
+Indiranagar,110,3.63,1146.36,158054,49,50,44.5,45.5
+JP Nagar,101,3.55,1242.57,152300,39,52,38.6,51.5
+Jayanagar,113,3.55,1361.95,162856,42,63,37.2,55.8
+Koramangala,109,3.42,1337.61,151091,33,57,30.3,52.3
+MG Road,93,3.38,1343.01,144990,25,46,26.9,49.5
+Marathahalli,121,3.43,1298.35,159459,38,55,31.4,45.5
+Whitefield,102,3.41,1459.8,136558,28,47,27.5,46.1

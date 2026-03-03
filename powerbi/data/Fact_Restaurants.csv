@@ -1,0 +1,845 @@
+restaurant_id,restaurant_name,rating,num_votes,cost_for_two,cuisine_count,online_order,table_booking,location,restaurant_type,service_type,popular_dish,cuisines,high_rated,multi_cuisine,rating_category,rating_category_sort,cost_category,cost_category_sort,cuisine_diversity,cuisine_diversity_sort,engagement_level,engagement_level_sort
+1,KFC,3.8,2005,600.0,4,No,Yes,Indiranagar,Bakery,Delivery,Biryani,"Mexican, Thai, Chinese, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+2,Resto_511,3.4,1731,1500.0,2,No,No,MG Road,Bar,Buffet,Dosa,"Desserts, North Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+3,Pizza Hut,3.2,2101,200.0,2,Yes,Yes,Jayanagar,Casual Dining,Drinks & nightlife,Sushi,"Fast Food, Desserts",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+4,Resto_759,4.7,665,1200.0,2,Yes,Yes,Koramangala,Bakery,Delivery,Sushi,"Continental, Mexican",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+5,Resto_109,2.8,2552,1200.0,1,No,No,Indiranagar,Cafe,Dine-out,Sushi,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+6,Pizza Hut,3.2,164,3000.0,5,No,No,HSR Layout,Bar,Buffet,Pasta,"Chinese, Mexican, Beverages, Desserts, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+7,Resto_758,2.4,637,1000.0,4,Yes,Yes,Jayanagar,Fine Dining,Cafes,Pasta,"North Indian, Fast Food, Italian, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+8,Burger King,4.3,1871,1000.0,2,Yes,No,Whitefield,Casual Dining,Cafes,Sushi,"Italian, Continental",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+9,Burger King,3.2,1768,1200.0,3,No,Yes,Koramangala,Bar,Cafes,Pasta,"Mexican, North Indian, Italian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+10,Nandhana Palace,2.2,1850,2500.0,3,No,No,HSR Layout,Fine Dining,Pubs and bars,Salad,"Chinese, Mexican, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+11,Resto_649,4.1,2263,1500.0,4,Yes,No,Marathahalli,Casual Dining,Delivery,Salad,"Mexican, South Indian, Fast Food, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+12,Resto_737,3.3,2615,1500.0,5,Yes,Yes,Koramangala,Bar,Drinks & nightlife,Pizza,"Italian, Fast Food, Thai, Desserts, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+13,Resto_150,4.2,2285,1200.0,3,Yes,No,HSR Layout,Bakery,Drinks & nightlife,Pizza,"Mexican, Desserts, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+14,KFC,3.8,2776,1000.0,1,No,Yes,Jayanagar,Fine Dining,Pubs and bars,Sushi,North Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+15,Burger King,3.0,2199,3000.0,2,No,Yes,Indiranagar,Casual Dining,Cafes,Sushi,"Thai, South Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+16,KFC,2.2,980,2000.0,1,Yes,No,Marathahalli,Bakery,Drinks & nightlife,Biryani,Italian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+17,Resto_870,3.8,257,1200.0,3,No,No,Whitefield,Fine Dining,Buffet,Burgers,"Continental, Fast Food, Italian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+18,KFC,3.0,968,800.0,5,Yes,No,Jayanagar,Casual Dining,Delivery,Pasta,"Fast Food, Thai, Italian, Chinese, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+19,Burger King,4.5,1147,200.0,5,No,Yes,Whitefield,Quick Service Restaurant,Buffet,Burgers,"Thai, Mexican, Continental, South Indian, North Indian",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+20,Resto_372,4.2,2878,1000.0,2,Yes,No,HSR Layout,Bar,Delivery,Dosa,"Thai, Fast Food",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+21,Burger King,4.3,26,1200.0,4,Yes,No,Jayanagar,Fine Dining,Drinks & nightlife,Pizza,"Thai, Continental, South Indian, Chinese",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+22,Resto_366,2.1,2329,2000.0,2,No,Yes,Koramangala,Quick Service Restaurant,Drinks & nightlife,Burgers,"Chinese, Desserts",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+23,McDonald's,2.2,2013,800.0,1,Yes,No,Indiranagar,Cafe,Dine-out,Burgers,South Indian,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+24,Burger King,3.4,1243,2000.0,3,No,Yes,JP Nagar,Cafe,Delivery,Steak,"Thai, Fast Food, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+25,Burger King,2.8,2566,1200.0,5,No,Yes,Jayanagar,Cafe,Buffet,Dosa,"South Indian, North Indian, Beverages, Thai, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+26,Resto_722,2.1,1329,1200.0,5,No,Yes,HSR Layout,Casual Dining,Drinks & nightlife,Biryani,"Continental, Desserts, Mexican, Thai, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+27,Leon Grill,2.2,2642,1200.0,4,No,No,Marathahalli,Bakery,Delivery,Steak,"Fast Food, South Indian, Continental, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+28,Nandhana Palace,3.7,737,3000.0,4,Yes,Yes,Koramangala,Pub,Buffet,Pizza,"Thai, Chinese, North Indian, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+29,KFC,3.8,304,1000.0,4,No,No,Whitefield,Quick Service Restaurant,Delivery,Burgers,"South Indian, Mexican, Desserts, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+30,Nandhana Palace,3.8,221,2500.0,1,Yes,Yes,Whitefield,Pub,Dine-out,Burgers,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+31,Leon Grill,3.5,886,800.0,4,Yes,Yes,Marathahalli,Bar,Buffet,Burgers,"Continental, North Indian, Mexican, Thai",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+32,Resto_417,4.3,557,3000.0,2,Yes,Yes,Koramangala,Bakery,Buffet,Burgers,"Continental, Thai",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+33,Leon Grill,3.4,310,400.0,4,Yes,Yes,Marathahalli,Quick Service Restaurant,Cafes,Steak,"Thai, Continental, South Indian, Mexican",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+34,Resto_875,4.7,2812,200.0,1,No,Yes,MG Road,Cafe,Drinks & nightlife,Dosa,Fast Food,True,False,Excellent (4.5+),4,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+35,Resto_175,3.7,489,1500.0,2,No,No,Koramangala,Cafe,Drinks & nightlife,Dosa,"Beverages, North Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+36,Resto_566,2.4,48,200.0,4,No,Yes,Indiranagar,Bakery,Dine-out,Dosa,"North Indian, Chinese, Fast Food, Mexican",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Low (<100),1
+37,Nandhana Palace,3.0,847,400.0,4,Yes,Yes,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"Chinese, Desserts, Beverages, South Indian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+38,Resto_580,2.0,1266,1000.0,2,Yes,Yes,HSR Layout,Pub,Delivery,Salad,"North Indian, Italian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+39,Nandhana Palace,2.9,807,400.0,4,No,No,Koramangala,Bar,Buffet,Sushi,"Desserts, North Indian, Continental, Italian",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+40,Pizza Hut,4.1,2922,1000.0,5,No,Yes,HSR Layout,Cafe,Buffet,Steak,"North Indian, Chinese, Mexican, Beverages, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+41,Onesta,2.3,907,2000.0,2,No,No,MG Road,Fine Dining,Pubs and bars,Steak,"Continental, Thai",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+42,Leon Grill,3.6,2876,400.0,3,Yes,No,MG Road,Quick Service Restaurant,Dine-out,Dosa,"Italian, Thai, Continental",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+43,Resto_651,2.1,1432,2000.0,2,Yes,No,HSR Layout,Quick Service Restaurant,Drinks & nightlife,Pizza,"Fast Food, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+44,Resto_944,3.4,402,1200.0,5,Yes,Yes,Marathahalli,Bar,Drinks & nightlife,Dosa,"Thai, North Indian, Beverages, Fast Food, Chinese",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+45,Resto_531,4.5,417,2000.0,4,Yes,Yes,Jayanagar,Bakery,Buffet,Pizza,"South Indian, North Indian, Chinese, Fast Food",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+46,Resto_329,3.9,1116,800.0,3,No,No,Jayanagar,Cafe,Dine-out,Dosa,"Chinese, North Indian, Fast Food",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+47,Onesta,4.2,1630,2000.0,1,No,No,Jayanagar,Bar,Dine-out,Pizza,Italian,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+48,Resto_191,2.4,318,2000.0,3,Yes,Yes,HSR Layout,Quick Service Restaurant,Pubs and bars,Burgers,"South Indian, Chinese, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+49,McDonald's,3.8,1811,600.0,2,No,Yes,HSR Layout,Quick Service Restaurant,Drinks & nightlife,Burgers,"Chinese, Mexican",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+50,Onesta,4.2,1305,400.0,4,No,No,Indiranagar,Pub,Buffet,Dosa,"Mexican, Italian, Thai, South Indian",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+51,Resto_470,3.7,933,3000.0,1,Yes,Yes,Whitefield,Cafe,Cafes,Biryani,Beverages,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+52,Burger King,4.6,1890,2500.0,2,Yes,Yes,Indiranagar,Fine Dining,Cafes,Salad,"Desserts, Continental",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+53,Pizza Hut,3.9,373,2000.0,3,No,No,MG Road,Cafe,Drinks & nightlife,Salad,"Mexican, Thai, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+54,Resto_732,2.3,1075,1200.0,2,No,No,Indiranagar,Fine Dining,Dine-out,Salad,"Thai, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+55,Resto_351,2.8,1804,600.0,2,Yes,No,Indiranagar,Bakery,Buffet,Pasta,"Fast Food, Mexican",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+56,Empire Restaurant,2.7,889,1200.0,5,Yes,Yes,Koramangala,Cafe,Cafes,Burgers,"Continental, Italian, Thai, Fast Food, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+57,Resto_549,3.1,1492,600.0,5,No,Yes,MG Road,Cafe,Drinks & nightlife,Biryani,"Continental, Chinese, Desserts, Thai, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+58,Resto_308,2.9,2888,1200.0,2,Yes,Yes,Jayanagar,Bakery,Dine-out,Pizza,"Fast Food, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+59,Empire Restaurant,3.0,133,400.0,3,Yes,No,Whitefield,Bakery,Buffet,Biryani,"Fast Food, Beverages, Italian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+60,Onesta,3.9,317,3000.0,4,No,Yes,Koramangala,Bar,Delivery,Biryani,"Chinese, Thai, Mexican, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+61,Empire Restaurant,3.6,2226,800.0,2,No,Yes,Marathahalli,Fine Dining,Cafes,Pasta,"Thai, Mexican",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+62,Resto_284,3.3,137,800.0,1,Yes,No,HSR Layout,Bakery,Dine-out,Sushi,Beverages,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Medium (100–500),2
+63,Leon Grill,3.3,2731,2000.0,4,Yes,No,Koramangala,Bar,Pubs and bars,Steak,"Continental, Beverages, South Indian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+64,Resto_625,4.5,2700,800.0,4,Yes,Yes,Jayanagar,Quick Service Restaurant,Pubs and bars,Steak,"North Indian, Italian, Mexican, South Indian",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+65,Resto_856,4.8,1728,1200.0,4,Yes,Yes,JP Nagar,Fine Dining,Pubs and bars,Salad,"North Indian, Continental, Thai, Italian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+66,Resto_166,4.4,545,800.0,5,No,Yes,Jayanagar,Casual Dining,Buffet,Steak,"Fast Food, North Indian, South Indian, Italian, Desserts",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+67,Resto_579,4.3,2648,1200.0,3,No,No,MG Road,Cafe,Dine-out,Biryani,"Chinese, Fast Food, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+68,Resto_411,3.9,369,3000.0,2,Yes,No,MG Road,Bar,Cafes,Dosa,"Italian, Chinese",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+69,McDonald's,3.2,1852,1500.0,4,Yes,No,Marathahalli,Bakery,Dine-out,Burgers,"Thai, Fast Food, Beverages, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+70,KFC,4.0,923,800.0,2,Yes,No,HSR Layout,Fine Dining,Dine-out,Pizza,"Mexican, Beverages",True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+71,Resto_144,4.3,1577,2500.0,4,No,Yes,Koramangala,Quick Service Restaurant,Dine-out,Pasta,"Mexican, Chinese, Italian, Continental",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+72,Onesta,2.5,1682,2500.0,1,Yes,No,MG Road,Cafe,Dine-out,Steak,South Indian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+73,Pizza Hut,3.2,928,2000.0,1,No,Yes,JP Nagar,Fine Dining,Delivery,Dosa,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+74,Nandhana Palace,4.5,867,2000.0,4,No,Yes,HSR Layout,Bar,Cafes,Salad,"Beverages, Mexican, Chinese, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+75,Pizza Hut,4.8,690,1000.0,2,Yes,No,Koramangala,Quick Service Restaurant,Cafes,Sushi,"Italian, Mexican",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+76,Pizza Hut,3.6,1325,2000.0,5,No,Yes,Marathahalli,Quick Service Restaurant,Cafes,Sushi,"Beverages, South Indian, Chinese, Continental, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+77,Resto_70,4.0,1942,1500.0,1,No,No,Indiranagar,Casual Dining,Buffet,Pasta,Chinese,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+78,KFC,4.8,2507,600.0,4,Yes,Yes,Marathahalli,Bar,Pubs and bars,Steak,"Mexican, Beverages, Italian, Desserts",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+79,Resto_206,2.0,1033,2000.0,3,Yes,Yes,Whitefield,Fine Dining,Pubs and bars,Dosa,"Mexican, Fast Food, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+80,KFC,2.7,534,400.0,5,Yes,No,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"Fast Food, Beverages, North Indian, Thai, Desserts",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+81,Nandhana Palace,4.6,29,600.0,5,No,Yes,MG Road,Fine Dining,Dine-out,Burgers,"Thai, Italian, North Indian, Continental, Beverages",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Low (<100),1
+82,Resto_33,4.4,1033,200.0,1,No,No,Indiranagar,Bakery,Pubs and bars,Burgers,Beverages,True,False,Good (4.0–4.4),3,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+83,Leon Grill,2.3,1262,600.0,3,No,No,Marathahalli,Quick Service Restaurant,Delivery,Steak,"Chinese, South Indian, Fast Food",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+84,Pizza Hut,3.6,890,200.0,5,Yes,Yes,Whitefield,Fine Dining,Drinks & nightlife,Dosa,"North Indian, Desserts, Beverages, Fast Food, South Indian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+85,Burger King,4.0,2011,3000.0,3,Yes,No,Jayanagar,Bakery,Delivery,Pasta,"South Indian, North Indian, Continental",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+86,KFC,2.3,298,600.0,3,Yes,No,Indiranagar,Pub,Pubs and bars,Biryani,"Desserts, North Indian, Fast Food",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+87,Empire Restaurant,3.2,498,200.0,3,No,No,Marathahalli,Bakery,Drinks & nightlife,Salad,"Beverages, North Indian, Italian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+88,Resto_783,3.1,961,800.0,3,No,No,JP Nagar,Pub,Buffet,Pizza,"Chinese, South Indian, Thai",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+89,Empire Restaurant,3.6,850,200.0,2,Yes,No,Koramangala,Cafe,Drinks & nightlife,Dosa,"North Indian, Thai",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,High (500–1K),3
+90,Resto_66,2.1,60,200.0,2,Yes,Yes,JP Nagar,Bar,Pubs and bars,Pasta,"Fast Food, Thai",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Low (<100),1
+91,Resto_129,3.2,2030,600.0,4,Yes,Yes,Koramangala,Quick Service Restaurant,Dine-out,Salad,"Beverages, Thai, Mexican, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+92,Resto_497,4.7,981,2500.0,5,Yes,Yes,Jayanagar,Quick Service Restaurant,Delivery,Pizza,"Continental, Chinese, Italian, Desserts, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+93,McDonald's,4.8,1352,400.0,4,No,No,Indiranagar,Casual Dining,Drinks & nightlife,Burgers,"Mexican, South Indian, North Indian, Continental",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+94,Nandhana Palace,3.9,1356,2000.0,2,No,Yes,JP Nagar,Quick Service Restaurant,Pubs and bars,Pizza,"Fast Food, Beverages",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+95,Pizza Hut,3.4,2995,1500.0,1,No,Yes,Jayanagar,Cafe,Cafes,Steak,Mexican,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+96,Resto_71,4.5,1732,800.0,5,No,Yes,Koramangala,Quick Service Restaurant,Delivery,Burgers,"Continental, Thai, Chinese, Fast Food, Mexican",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+97,KFC,2.3,2512,400.0,5,Yes,Yes,JP Nagar,Cafe,Buffet,Sushi,"Beverages, North Indian, Fast Food, Mexican, Italian",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+98,Onesta,2.3,917,400.0,1,Yes,No,Koramangala,Bar,Dine-out,Burgers,South Indian,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,High (500–1K),3
+99,Resto_495,4.1,1944,200.0,5,Yes,No,Jayanagar,Pub,Cafes,Pizza,"Continental, Italian, Desserts, South Indian, Chinese",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+100,Nandhana Palace,3.6,532,600.0,3,No,Yes,Jayanagar,Pub,Pubs and bars,Biryani,"North Indian, Thai, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+101,Pizza Hut,3.0,1238,1000.0,5,Yes,Yes,Koramangala,Fine Dining,Delivery,Salad,"South Indian, Continental, North Indian, Desserts, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+102,Resto_238,4.0,1314,1000.0,1,Yes,Yes,MG Road,Bar,Buffet,Biryani,Mexican,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+103,Nandhana Palace,4.4,1778,2000.0,1,No,No,Whitefield,Cafe,Delivery,Sushi,Mexican,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+104,Pizza Hut,3.4,2511,800.0,2,Yes,No,JP Nagar,Quick Service Restaurant,Cafes,Sushi,"Desserts, Mexican",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+105,Resto_35,2.3,105,800.0,4,Yes,Yes,Whitefield,Pub,Buffet,Pizza,"Mexican, Italian, Chinese, Continental",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+106,KFC,2.8,2084,600.0,4,Yes,Yes,Whitefield,Bakery,Cafes,Burgers,"North Indian, Continental, Beverages, Fast Food",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+107,Resto_8,4.5,1259,400.0,2,Yes,Yes,HSR Layout,Casual Dining,Dine-out,Pasta,"Fast Food, Chinese",True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Dual Cuisine,2,Very High (1K+),4
+108,Resto_795,2.9,1982,400.0,4,No,Yes,MG Road,Quick Service Restaurant,Pubs and bars,Sushi,"Continental, North Indian, Beverages, Chinese",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+109,Pizza Hut,3.6,1706,1200.0,2,Yes,No,Jayanagar,Bakery,Delivery,Sushi,"Continental, Italian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+110,Burger King,4.5,1609,600.0,4,Yes,Yes,JP Nagar,Quick Service Restaurant,Delivery,Pasta,"Continental, Italian, Chinese, Desserts",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+111,Empire Restaurant,4.9,2327,2500.0,2,Yes,Yes,MG Road,Bakery,Drinks & nightlife,Pizza,"Mexican, Chinese",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+112,Empire Restaurant,4.1,1256,600.0,3,Yes,No,Jayanagar,Pub,Buffet,Pasta,"Desserts, Fast Food, Continental",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+113,Onesta,4.2,2181,1500.0,4,No,No,HSR Layout,Bakery,Pubs and bars,Steak,"Desserts, Continental, South Indian, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+114,Resto_38,3.0,1058,400.0,5,No,Yes,JP Nagar,Quick Service Restaurant,Buffet,Salad,"Continental, Beverages, North Indian, Fast Food, Chinese",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+115,Burger King,3.8,589,1000.0,2,No,No,Jayanagar,Bar,Drinks & nightlife,Biryani,"Chinese, Mexican",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+116,Resto_965,2.4,419,200.0,1,Yes,No,JP Nagar,Bakery,Drinks & nightlife,Dosa,Fast Food,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Medium (100–500),2
+117,McDonald's,3.6,1025,600.0,1,Yes,No,Koramangala,Pub,Cafes,Burgers,Chinese,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+118,Leon Grill,4.2,1943,1200.0,5,No,Yes,HSR Layout,Pub,Dine-out,Steak,"Beverages, Desserts, Fast Food, South Indian, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+119,Resto_79,4.2,2023,1200.0,5,Yes,Yes,Marathahalli,Bar,Cafes,Salad,"Fast Food, Desserts, Thai, Mexican, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+120,Resto_622,4.6,580,1000.0,4,Yes,Yes,Koramangala,Fine Dining,Buffet,Biryani,"Mexican, Thai, North Indian, Chinese",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+121,Empire Restaurant,2.9,2967,2500.0,5,No,Yes,HSR Layout,Pub,Delivery,Dosa,"Italian, Thai, Beverages, Desserts, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+122,Resto_938,4.6,1227,2000.0,1,Yes,No,MG Road,Cafe,Delivery,Sushi,South Indian,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+123,McDonald's,2.5,182,2500.0,5,No,No,Whitefield,Cafe,Dine-out,Sushi,"North Indian, Chinese, Italian, Mexican, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+124,McDonald's,4.1,1306,2000.0,4,No,Yes,Marathahalli,Quick Service Restaurant,Buffet,Burgers,"Thai, Desserts, Continental, Mexican",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+125,Pizza Hut,3.7,1705,400.0,4,Yes,Yes,Indiranagar,Cafe,Dine-out,Sushi,"Chinese, Thai, North Indian, South Indian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+126,McDonald's,2.6,1009,800.0,3,No,No,Whitefield,Pub,Cafes,Sushi,"Italian, Continental, Beverages",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+127,Resto_404,3.1,1598,400.0,1,No,Yes,JP Nagar,Pub,Cafes,Sushi,Desserts,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+128,Pizza Hut,3.3,365,1500.0,3,Yes,Yes,Jayanagar,Quick Service Restaurant,Delivery,Salad,"South Indian, Italian, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+129,Nandhana Palace,4.6,631,400.0,4,No,Yes,HSR Layout,Quick Service Restaurant,Dine-out,Pasta,"Beverages, Continental, Thai, Chinese",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+130,Pizza Hut,2.5,1186,3000.0,4,No,Yes,Indiranagar,Fine Dining,Dine-out,Biryani,"Fast Food, Desserts, Continental, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+131,McDonald's,4.8,86,200.0,3,No,No,Jayanagar,Cafe,Buffet,Steak,"Beverages, North Indian, Italian",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Low (<100),1
+132,Resto_17,4.6,1000,1000.0,2,No,Yes,JP Nagar,Quick Service Restaurant,Pubs and bars,Biryani,"Desserts, Beverages",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+133,Burger King,4.0,1649,200.0,4,No,Yes,Marathahalli,Cafe,Pubs and bars,Pizza,"Beverages, South Indian, North Indian, Fast Food",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+134,Resto_518,2.3,2322,800.0,2,No,Yes,HSR Layout,Cafe,Pubs and bars,Salad,"North Indian, South Indian",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+135,Resto_899,2.9,1543,200.0,1,Yes,No,Indiranagar,Casual Dining,Delivery,Salad,Chinese,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+136,Pizza Hut,3.0,2310,600.0,3,Yes,Yes,MG Road,Quick Service Restaurant,Buffet,Steak,"Mexican, Thai, South Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+137,Nandhana Palace,4.1,875,1500.0,3,Yes,No,Marathahalli,Pub,Delivery,Burgers,"Italian, Beverages, Chinese",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+138,Onesta,3.0,2418,600.0,3,No,Yes,JP Nagar,Bar,Cafes,Steak,"Desserts, South Indian, Chinese",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+139,Resto_718,2.9,145,1500.0,1,No,Yes,Indiranagar,Quick Service Restaurant,Dine-out,Pizza,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+140,Burger King,3.9,2258,2000.0,4,Yes,Yes,HSR Layout,Bakery,Cafes,Sushi,"Italian, Mexican, Thai, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+141,Leon Grill,2.1,534,1000.0,3,Yes,Yes,Marathahalli,Fine Dining,Drinks & nightlife,Steak,"South Indian, Italian, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+142,Resto_49,4.2,833,2000.0,2,No,No,Whitefield,Pub,Drinks & nightlife,Pasta,"Continental, Desserts",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+143,Nandhana Palace,3.3,1656,400.0,1,Yes,No,MG Road,Quick Service Restaurant,Pubs and bars,Biryani,Mexican,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+144,McDonald's,4.4,1529,400.0,4,No,Yes,MG Road,Pub,Pubs and bars,Pasta,"Italian, Thai, Mexican, Beverages",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+145,Onesta,3.5,986,2000.0,3,Yes,Yes,HSR Layout,Pub,Buffet,Dosa,"North Indian, Fast Food, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+146,Nandhana Palace,3.7,2651,3000.0,2,No,No,MG Road,Casual Dining,Buffet,Biryani,"North Indian, South Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+147,Leon Grill,2.1,2824,600.0,3,No,Yes,MG Road,Pub,Drinks & nightlife,Steak,"North Indian, Desserts, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+148,Resto_873,3.1,2255,1000.0,1,Yes,No,MG Road,Casual Dining,Buffet,Dosa,Italian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+149,Onesta,4.2,2207,2500.0,5,Yes,No,Whitefield,Fine Dining,Dine-out,Pizza,"Mexican, Fast Food, Thai, Chinese, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+150,McDonald's,2.2,2990,400.0,5,Yes,No,Whitefield,Bakery,Drinks & nightlife,Biryani,"Chinese, Beverages, Fast Food, Desserts, Italian",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+151,McDonald's,4.6,2835,1000.0,1,Yes,Yes,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Pasta,Chinese,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+152,Empire Restaurant,3.0,1047,3000.0,4,No,Yes,Marathahalli,Bar,Delivery,Salad,"Beverages, Chinese, Mexican, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+153,McDonald's,4.7,360,1500.0,1,Yes,No,MG Road,Bar,Cafes,Pizza,Italian,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+154,Empire Restaurant,2.4,740,800.0,4,No,Yes,Jayanagar,Fine Dining,Dine-out,Salad,"North Indian, Mexican, Thai, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+155,Pizza Hut,4.1,1099,2000.0,2,No,No,JP Nagar,Bar,Drinks & nightlife,Steak,"Chinese, Continental",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+156,Resto_555,4.7,2914,200.0,3,Yes,No,MG Road,Cafe,Drinks & nightlife,Burgers,"North Indian, South Indian, Fast Food",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+157,Resto_421,2.8,2530,200.0,3,Yes,Yes,Marathahalli,Cafe,Pubs and bars,Steak,"Fast Food, Desserts, Chinese",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+158,KFC,3.5,76,800.0,5,Yes,Yes,Indiranagar,Fine Dining,Buffet,Pizza,"South Indian, North Indian, Continental, Mexican, Chinese",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Low (<100),1
+159,Resto_663,4.9,321,400.0,5,Yes,Yes,Indiranagar,Cafe,Buffet,Biryani,"Beverages, Fast Food, Mexican, Continental, Thai",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+160,Resto_60,2.5,541,1000.0,5,No,No,JP Nagar,Pub,Cafes,Pizza,"Continental, South Indian, Fast Food, Mexican, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+161,Onesta,4.8,2372,2500.0,3,Yes,Yes,Koramangala,Fine Dining,Delivery,Pasta,"North Indian, Fast Food, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+162,Resto_674,4.1,2752,2500.0,3,No,No,Indiranagar,Fine Dining,Dine-out,Biryani,"North Indian, Mexican, Chinese",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+163,McDonald's,2.9,354,600.0,4,Yes,No,Whitefield,Bar,Buffet,Steak,"Mexican, Fast Food, North Indian, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+164,McDonald's,4.8,2107,600.0,4,No,No,Indiranagar,Cafe,Pubs and bars,Burgers,"North Indian, Continental, South Indian, Thai",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+165,Pizza Hut,4.8,1133,2000.0,1,No,No,Marathahalli,Bar,Dine-out,Pasta,Thai,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+166,Nandhana Palace,2.5,848,800.0,1,No,No,MG Road,Bakery,Delivery,Pasta,Italian,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+167,Resto_924,3.8,510,800.0,5,No,No,MG Road,Quick Service Restaurant,Pubs and bars,Pasta,"Desserts, North Indian, Chinese, Italian, Continental",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+168,Pizza Hut,4.3,938,800.0,3,Yes,No,Koramangala,Bar,Pubs and bars,Burgers,"Mexican, Continental, Chinese",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+169,Leon Grill,2.5,1155,3000.0,2,Yes,No,Koramangala,Quick Service Restaurant,Cafes,Pizza,"South Indian, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+170,Resto_858,3.6,339,1500.0,1,No,Yes,HSR Layout,Fine Dining,Delivery,Salad,Desserts,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+171,McDonald's,2.2,1556,1200.0,5,No,Yes,Jayanagar,Quick Service Restaurant,Cafes,Biryani,"Chinese, Italian, South Indian, Thai, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+172,KFC,3.9,1013,1000.0,1,No,Yes,Whitefield,Bar,Delivery,Salad,Desserts,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+173,Pizza Hut,3.4,329,400.0,3,No,No,Koramangala,Bakery,Buffet,Dosa,"Fast Food, Continental, North Indian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+174,Resto_101,4.4,302,2000.0,1,No,No,Jayanagar,Quick Service Restaurant,Buffet,Pasta,Desserts,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+175,Pizza Hut,3.5,1016,1000.0,1,Yes,Yes,MG Road,Bakery,Delivery,Biryani,Continental,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+176,McDonald's,4.8,460,1500.0,5,Yes,Yes,Jayanagar,Bar,Pubs and bars,Salad,"Chinese, Desserts, Italian, Mexican, North Indian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+177,Pizza Hut,4.1,2636,800.0,4,Yes,Yes,Jayanagar,Pub,Drinks & nightlife,Steak,"Desserts, Italian, Beverages, Fast Food",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+178,McDonald's,4.7,1528,200.0,3,No,No,MG Road,Bakery,Buffet,Steak,"Fast Food, Chinese, Mexican",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+179,Resto_355,3.0,347,800.0,2,No,Yes,Marathahalli,Fine Dining,Cafes,Salad,"South Indian, North Indian",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Medium (100–500),2
+180,Onesta,2.5,1662,1500.0,1,No,Yes,Indiranagar,Pub,Dine-out,Pizza,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+181,Leon Grill,4.1,1769,1200.0,2,Yes,No,Indiranagar,Quick Service Restaurant,Cafes,Steak,"North Indian, Desserts",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+182,Resto_94,4.2,1583,400.0,4,No,No,JP Nagar,Cafe,Buffet,Steak,"Desserts, Thai, Continental, Mexican",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+183,Pizza Hut,2.2,646,200.0,5,No,No,Whitefield,Casual Dining,Drinks & nightlife,Salad,"Fast Food, Italian, Continental, Beverages, Desserts",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+184,Resto_807,4.6,1507,1500.0,3,Yes,No,Koramangala,Bakery,Dine-out,Steak,"South Indian, North Indian, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+185,Resto_199,3.3,2569,2500.0,5,No,Yes,Jayanagar,Bar,Buffet,Dosa,"Continental, Thai, Chinese, North Indian, Italian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+186,Resto_422,2.7,390,3000.0,3,No,No,Koramangala,Casual Dining,Drinks & nightlife,Biryani,"Italian, Desserts, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+187,Onesta,3.7,2851,2000.0,4,Yes,Yes,Jayanagar,Bakery,Delivery,Salad,"Thai, Desserts, North Indian, Chinese",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+188,Onesta,3.6,1056,2500.0,1,Yes,No,Marathahalli,Fine Dining,Dine-out,Dosa,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+189,Leon Grill,2.1,1193,600.0,3,Yes,Yes,JP Nagar,Fine Dining,Delivery,Pizza,"Fast Food, Chinese, North Indian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+190,Resto_605,3.4,2099,1500.0,3,No,No,MG Road,Cafe,Dine-out,Pasta,"South Indian, Italian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+191,Empire Restaurant,3.3,1247,3000.0,2,No,Yes,Whitefield,Bakery,Cafes,Pasta,"Mexican, Continental",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+192,Burger King,4.0,2921,3000.0,2,No,Yes,Jayanagar,Fine Dining,Pubs and bars,Sushi,"South Indian, Mexican",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+193,McDonald's,3.2,159,600.0,3,Yes,No,Indiranagar,Casual Dining,Buffet,Pizza,"South Indian, Continental, Mexican",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+194,Resto_184,3.8,2651,1000.0,4,Yes,Yes,Whitefield,Bakery,Pubs and bars,Burgers,"Beverages, Desserts, North Indian, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+195,Onesta,2.9,2942,2500.0,3,Yes,No,JP Nagar,Fine Dining,Cafes,Burgers,"Mexican, South Indian, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+196,Onesta,3.1,2925,600.0,5,Yes,No,Koramangala,Pub,Dine-out,Burgers,"Beverages, South Indian, Chinese, Mexican, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+197,Nandhana Palace,2.5,1785,2500.0,5,No,No,JP Nagar,Bar,Drinks & nightlife,Pizza,"South Indian, Italian, Continental, Chinese, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+198,Leon Grill,2.2,1276,600.0,3,Yes,Yes,MG Road,Pub,Drinks & nightlife,Dosa,"Continental, Beverages, South Indian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+199,Resto_287,2.7,2287,600.0,4,Yes,Yes,JP Nagar,Bar,Pubs and bars,Salad,"Italian, North Indian, Mexican, South Indian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+200,Resto_457,3.1,2215,200.0,4,No,No,Koramangala,Fine Dining,Pubs and bars,Pizza,"Continental, Chinese, South Indian, Thai",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+201,McDonald's,4.5,2744,1200.0,4,Yes,Yes,JP Nagar,Fine Dining,Cafes,Burgers,"Italian, Beverages, Fast Food, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+202,McDonald's,4.4,141,600.0,5,No,Yes,Whitefield,Quick Service Restaurant,Dine-out,Pasta,"Fast Food, North Indian, Beverages, Thai, Mexican",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+203,Leon Grill,4.5,1575,400.0,2,No,No,Indiranagar,Bakery,Delivery,Sushi,"Chinese, Italian",True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Dual Cuisine,2,Very High (1K+),4
+204,Leon Grill,4.5,2049,600.0,2,No,No,HSR Layout,Bar,Delivery,Salad,"Thai, Beverages",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+205,Nandhana Palace,4.5,1563,600.0,1,No,Yes,Whitefield,Bakery,Buffet,Steak,South Indian,True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+206,Resto_682,4.3,173,200.0,3,Yes,Yes,Jayanagar,Quick Service Restaurant,Pubs and bars,Steak,"North Indian, Italian, Beverages",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+207,Resto_401,4.0,2343,2000.0,5,Yes,No,Marathahalli,Bakery,Drinks & nightlife,Sushi,"South Indian, Beverages, North Indian, Italian, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+208,Nandhana Palace,4.0,1624,2500.0,3,No,Yes,HSR Layout,Pub,Drinks & nightlife,Dosa,"Continental, Mexican, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+209,KFC,2.5,1574,600.0,4,Yes,No,MG Road,Cafe,Buffet,Steak,"North Indian, Italian, Mexican, Continental",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+210,Resto_836,2.4,69,600.0,3,No,No,Indiranagar,Casual Dining,Pubs and bars,Biryani,"Beverages, Desserts, Thai",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Low (<100),1
+211,Resto_344,4.1,2699,2000.0,2,Yes,Yes,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"Continental, Italian",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+212,Onesta,2.1,883,800.0,5,No,Yes,Jayanagar,Pub,Cafes,Burgers,"Beverages, Mexican, Chinese, Fast Food, South Indian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+213,Nandhana Palace,4.4,666,3000.0,2,No,No,JP Nagar,Quick Service Restaurant,Dine-out,Burgers,"Continental, Chinese",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+214,Empire Restaurant,2.7,2807,800.0,4,Yes,No,Whitefield,Bar,Pubs and bars,Dosa,"Mexican, Thai, Chinese, Beverages",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+215,Nandhana Palace,4.2,1849,3000.0,2,Yes,No,Marathahalli,Casual Dining,Delivery,Steak,"Fast Food, South Indian",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+216,KFC,4.9,1380,400.0,1,Yes,Yes,HSR Layout,Fine Dining,Delivery,Pasta,Italian,True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+217,Nandhana Palace,4.3,1063,3000.0,2,No,Yes,Marathahalli,Cafe,Pubs and bars,Pizza,"South Indian, Fast Food",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+218,Resto_438,2.3,2920,2000.0,4,No,Yes,MG Road,Bakery,Dine-out,Salad,"Fast Food, Beverages, Continental, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+219,Resto_765,3.3,1076,600.0,3,No,No,Marathahalli,Casual Dining,Pubs and bars,Salad,"Beverages, Thai, Fast Food",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+220,Resto_225,2.2,1819,200.0,4,No,No,Marathahalli,Casual Dining,Buffet,Biryani,"Desserts, Thai, Chinese, Italian",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+221,Resto_97,4.8,1523,600.0,1,Yes,Yes,Marathahalli,Bar,Pubs and bars,Sushi,Fast Food,True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+222,Pizza Hut,3.2,1139,2000.0,4,No,Yes,HSR Layout,Bar,Pubs and bars,Pizza,"Continental, North Indian, Mexican, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+223,Leon Grill,2.5,1085,1000.0,2,Yes,Yes,JP Nagar,Pub,Pubs and bars,Burgers,"Italian, Continental",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+224,Resto_852,3.6,2786,2500.0,3,No,No,Jayanagar,Casual Dining,Dine-out,Pasta,"Beverages, South Indian, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+225,Nandhana Palace,4.6,1956,2500.0,2,No,No,Whitefield,Cafe,Delivery,Pizza,"Continental, Italian",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+226,Burger King,3.6,2142,1200.0,2,No,No,JP Nagar,Casual Dining,Cafes,Steak,"Desserts, Mexican",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+227,Resto_830,4.8,258,1200.0,3,No,Yes,Koramangala,Bakery,Drinks & nightlife,Salad,"Mexican, Italian, Beverages",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+228,Leon Grill,3.2,1569,1000.0,4,Yes,No,HSR Layout,Fine Dining,Dine-out,Biryani,"South Indian, Italian, Thai, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+229,Burger King,4.5,1673,200.0,2,No,Yes,Marathahalli,Bakery,Pubs and bars,Burgers,"Mexican, Fast Food",True,False,Excellent (4.5+),4,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+230,Resto_311,2.6,2749,2000.0,2,Yes,No,HSR Layout,Bar,Cafes,Sushi,"Chinese, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+231,Resto_373,3.5,502,400.0,5,No,No,Marathahalli,Fine Dining,Delivery,Pizza,"Beverages, Continental, Desserts, Fast Food, South Indian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+232,Resto_134,2.7,2255,1200.0,4,Yes,No,JP Nagar,Quick Service Restaurant,Buffet,Pasta,"Desserts, Fast Food, South Indian, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+233,Pizza Hut,2.5,210,400.0,4,No,No,Whitefield,Bar,Dine-out,Pasta,"Chinese, Fast Food, Mexican, Italian",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+234,Burger King,3.9,1532,400.0,1,Yes,Yes,Whitefield,Quick Service Restaurant,Drinks & nightlife,Sushi,Desserts,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+235,Empire Restaurant,4.7,603,1500.0,5,Yes,No,Whitefield,Cafe,Cafes,Burgers,"Fast Food, South Indian, North Indian, Desserts, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+236,McDonald's,2.2,1769,400.0,4,No,No,Whitefield,Casual Dining,Buffet,Dosa,"Thai, Beverages, South Indian, Chinese",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+237,Nandhana Palace,3.1,1598,600.0,3,Yes,No,MG Road,Pub,Buffet,Salad,"Italian, South Indian, North Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+238,Resto_243,4.7,2987,3000.0,5,Yes,No,JP Nagar,Casual Dining,Dine-out,Dosa,"Beverages, South Indian, Chinese, North Indian, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+239,Resto_709,3.6,571,600.0,3,No,Yes,Jayanagar,Fine Dining,Dine-out,Steak,"North Indian, Chinese, Continental",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+240,Resto_32,3.5,1613,1000.0,4,No,Yes,Koramangala,Casual Dining,Drinks & nightlife,Salad,"South Indian, Desserts, Fast Food, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+241,Resto_804,2.4,1300,2500.0,1,Yes,No,Koramangala,Casual Dining,Drinks & nightlife,Sushi,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+242,Onesta,4.1,1311,600.0,3,No,Yes,HSR Layout,Quick Service Restaurant,Dine-out,Dosa,"Mexican, North Indian, Italian",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+243,Burger King,4.5,2728,600.0,2,No,Yes,JP Nagar,Cafe,Dine-out,Pizza,"Desserts, South Indian",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+244,Pizza Hut,3.8,564,1500.0,3,No,No,Whitefield,Casual Dining,Pubs and bars,Salad,"Continental, Thai, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+245,Burger King,3.6,377,3000.0,4,Yes,Yes,Marathahalli,Fine Dining,Cafes,Biryani,"Mexican, North Indian, South Indian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+246,Resto_681,2.6,643,1200.0,2,Yes,Yes,MG Road,Bar,Delivery,Burgers,"Continental, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+247,Resto_186,4.9,653,200.0,2,No,No,Indiranagar,Cafe,Drinks & nightlife,Steak,"Continental, Beverages",True,False,Excellent (4.5+),4,Budget (<₹300),1,Dual Cuisine,2,High (500–1K),3
+248,Resto_947,2.4,1103,600.0,3,No,Yes,HSR Layout,Quick Service Restaurant,Buffet,Biryani,"North Indian, Thai, Continental",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+249,Resto_180,3.6,850,1000.0,4,No,No,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Burgers,"Continental, Chinese, Beverages, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+250,Onesta,3.7,2968,600.0,5,No,No,MG Road,Casual Dining,Buffet,Dosa,"Italian, Mexican, Thai, Continental, South Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+251,Resto_399,3.8,313,2500.0,4,No,Yes,Marathahalli,Bar,Delivery,Biryani,"Italian, Continental, Desserts, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+252,Nandhana Palace,3.6,2079,200.0,4,No,Yes,Koramangala,Bakery,Dine-out,Sushi,"North Indian, Mexican, Thai, South Indian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+253,Resto_533,3.9,2087,400.0,5,Yes,Yes,HSR Layout,Casual Dining,Cafes,Steak,"Fast Food, Desserts, Continental, Thai, Mexican",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+254,Resto_809,4.1,2534,600.0,5,Yes,Yes,JP Nagar,Bakery,Buffet,Dosa,"Mexican, Thai, Continental, Chinese, Italian",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+255,Resto_271,4.0,409,1500.0,2,Yes,Yes,Whitefield,Bar,Delivery,Salad,"Beverages, Mexican",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+256,McDonald's,4.1,2641,3000.0,3,Yes,Yes,HSR Layout,Bakery,Dine-out,Pizza,"Fast Food, North Indian, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+257,Leon Grill,3.3,1536,600.0,3,No,No,Marathahalli,Casual Dining,Buffet,Biryani,"South Indian, Desserts, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+258,Empire Restaurant,4.3,725,3000.0,2,No,No,Jayanagar,Fine Dining,Cafes,Steak,"Chinese, Mexican",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+259,Resto_514,4.2,1427,800.0,3,No,No,Marathahalli,Fine Dining,Pubs and bars,Sushi,"North Indian, Mexican, Beverages",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+260,Resto_588,4.9,1991,2500.0,4,No,Yes,HSR Layout,Fine Dining,Pubs and bars,Pasta,"Chinese, Continental, Desserts, North Indian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+261,Empire Restaurant,4.3,2734,2500.0,4,Yes,Yes,JP Nagar,Bar,Cafes,Salad,"Fast Food, Beverages, Mexican, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+262,Pizza Hut,2.1,1122,3000.0,1,No,No,Marathahalli,Cafe,Delivery,Steak,Continental,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+263,Resto_181,2.1,1224,2000.0,2,Yes,No,Whitefield,Bar,Cafes,Pizza,"North Indian, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+264,Pizza Hut,3.3,167,2000.0,2,Yes,No,HSR Layout,Pub,Dine-out,Burgers,"Continental, North Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+265,McDonald's,3.9,1228,2000.0,1,Yes,No,Marathahalli,Quick Service Restaurant,Buffet,Pizza,North Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+266,Resto_316,3.9,614,1500.0,2,Yes,No,Jayanagar,Bar,Pubs and bars,Dosa,"South Indian, North Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+267,Leon Grill,3.5,1441,1500.0,5,No,Yes,Whitefield,Casual Dining,Delivery,Sushi,"Chinese, Thai, Mexican, Fast Food, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+268,Resto_598,3.1,2524,1500.0,1,No,Yes,MG Road,Bar,Cafes,Pasta,Fast Food,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+269,Empire Restaurant,4.0,948,2000.0,3,Yes,No,Koramangala,Quick Service Restaurant,Pubs and bars,Sushi,"Chinese, Thai, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+270,Resto_623,2.7,448,1000.0,1,No,Yes,Koramangala,Bar,Dine-out,Pasta,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+271,Leon Grill,3.6,1886,600.0,3,Yes,Yes,JP Nagar,Cafe,Buffet,Biryani,"Italian, Desserts, Beverages",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+272,Resto_869,4.9,1398,2500.0,5,No,No,Whitefield,Bar,Drinks & nightlife,Salad,"Fast Food, Thai, Continental, Mexican, Italian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+273,Pizza Hut,2.3,1256,600.0,2,Yes,Yes,MG Road,Fine Dining,Cafes,Dosa,"North Indian, Thai",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+274,Burger King,3.5,987,400.0,5,Yes,Yes,HSR Layout,Pub,Buffet,Salad,"Continental, Thai, Fast Food, Mexican, Italian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+275,Empire Restaurant,4.1,856,2500.0,4,No,No,Koramangala,Cafe,Buffet,Pizza,"Chinese, Continental, Desserts, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+276,Burger King,4.6,2200,200.0,5,Yes,No,Indiranagar,Fine Dining,Drinks & nightlife,Biryani,"Beverages, North Indian, Desserts, Italian, Thai",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+277,McDonald's,3.1,1646,3000.0,2,Yes,No,Koramangala,Cafe,Dine-out,Dosa,"Fast Food, Italian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+278,Nandhana Palace,3.6,2876,800.0,5,Yes,No,MG Road,Bar,Cafes,Steak,"Italian, Continental, Thai, Chinese, Fast Food",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+279,Resto_501,4.4,2141,200.0,3,Yes,No,Indiranagar,Bakery,Drinks & nightlife,Burgers,"Desserts, North Indian, Beverages",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+280,Leon Grill,2.4,321,200.0,1,Yes,No,MG Road,Fine Dining,Dine-out,Biryani,Chinese,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Medium (100–500),2
+281,McDonald's,2.8,2229,800.0,4,Yes,No,Jayanagar,Bakery,Cafes,Sushi,"Thai, Chinese, Continental, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+282,Onesta,4.2,1810,1500.0,5,No,No,Jayanagar,Casual Dining,Drinks & nightlife,Salad,"Desserts, North Indian, Thai, Mexican, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+283,McDonald's,4.8,1259,600.0,5,No,Yes,Indiranagar,Quick Service Restaurant,Dine-out,Pasta,"Thai, Desserts, Beverages, South Indian, Fast Food",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+284,KFC,2.2,1675,1500.0,3,No,No,Marathahalli,Cafe,Buffet,Salad,"Italian, Continental, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+285,Resto_325,4.0,1448,2500.0,3,No,Yes,Indiranagar,Cafe,Buffet,Pasta,"North Indian, Thai, Mexican",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+286,McDonald's,3.3,167,2500.0,2,Yes,Yes,JP Nagar,Quick Service Restaurant,Drinks & nightlife,Pasta,"Beverages, Chinese",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+287,Pizza Hut,4.8,1550,400.0,3,Yes,No,Indiranagar,Pub,Delivery,Dosa,"Fast Food, Thai, Italian",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+288,Burger King,3.0,1919,400.0,4,No,Yes,Whitefield,Quick Service Restaurant,Delivery,Sushi,"Beverages, Italian, Continental, Thai",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+289,Pizza Hut,3.3,826,2500.0,1,Yes,Yes,Whitefield,Cafe,Pubs and bars,Pasta,Fast Food,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+290,Resto_698,4.8,124,2500.0,4,No,No,Marathahalli,Pub,Delivery,Sushi,"Desserts, South Indian, Fast Food, Thai",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+291,Leon Grill,3.3,695,3000.0,1,No,Yes,Whitefield,Cafe,Dine-out,Pizza,Continental,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+292,Resto_462,2.2,118,2500.0,2,No,No,MG Road,Fine Dining,Buffet,Burgers,"North Indian, Continental",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+293,Resto_673,3.3,1077,1200.0,2,Yes,Yes,Indiranagar,Bar,Drinks & nightlife,Pizza,"Continental, Chinese",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+294,Nandhana Palace,2.1,1052,3000.0,4,No,No,Indiranagar,Bar,Drinks & nightlife,Biryani,"Chinese, Italian, Continental, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+295,Resto_309,4.6,1695,600.0,4,Yes,Yes,MG Road,Quick Service Restaurant,Buffet,Burgers,"Continental, South Indian, Italian, North Indian",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+296,Resto_574,3.4,547,2000.0,3,Yes,Yes,Indiranagar,Casual Dining,Dine-out,Burgers,"Thai, South Indian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+297,Leon Grill,4.4,652,1500.0,4,No,No,Koramangala,Pub,Drinks & nightlife,Dosa,"Thai, Mexican, Desserts, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+298,Empire Restaurant,3.0,2016,600.0,4,No,Yes,MG Road,Bakery,Dine-out,Biryani,"North Indian, Beverages, Chinese, Fast Food",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+299,Resto_697,3.0,1510,1000.0,1,Yes,Yes,Whitefield,Pub,Cafes,Salad,Fast Food,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+300,KFC,3.7,1597,600.0,2,Yes,No,HSR Layout,Bakery,Cafes,Salad,"South Indian, Chinese",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+301,KFC,4.4,780,3000.0,4,Yes,No,JP Nagar,Casual Dining,Delivery,Salad,"North Indian, Chinese, Desserts, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+302,Resto_773,4.5,2832,400.0,3,No,No,Marathahalli,Bar,Pubs and bars,Burgers,"Italian, Beverages, Chinese",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+303,McDonald's,2.8,353,3000.0,2,No,Yes,Marathahalli,Cafe,Drinks & nightlife,Salad,"Italian, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+304,Pizza Hut,3.9,2373,1000.0,4,Yes,Yes,Indiranagar,Casual Dining,Delivery,Pizza,"Fast Food, Chinese, Beverages, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+305,Leon Grill,4.0,1857,800.0,4,Yes,No,Indiranagar,Cafe,Dine-out,Steak,"Mexican, South Indian, Chinese, North Indian",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+306,Resto_145,2.5,1130,2000.0,4,No,No,MG Road,Quick Service Restaurant,Delivery,Salad,"Chinese, Thai, Continental, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+307,Burger King,2.2,1008,1500.0,2,No,Yes,JP Nagar,Cafe,Pubs and bars,Salad,"Desserts, Italian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+308,Nandhana Palace,4.5,380,400.0,1,No,Yes,JP Nagar,Quick Service Restaurant,Cafes,Pizza,South Indian,True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Single Cuisine,1,Medium (100–500),2
+309,Nandhana Palace,3.7,2942,400.0,4,No,No,MG Road,Bakery,Pubs and bars,Pasta,"Italian, South Indian, North Indian, Mexican",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+310,Leon Grill,2.3,1737,1000.0,5,Yes,No,Marathahalli,Cafe,Buffet,Dosa,"Desserts, South Indian, Mexican, Italian, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+311,Nandhana Palace,2.2,2917,200.0,4,Yes,Yes,Marathahalli,Bar,Drinks & nightlife,Sushi,"Beverages, Italian, Continental, Chinese",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+312,Resto_297,4.4,2824,200.0,3,No,No,Indiranagar,Pub,Cafes,Sushi,"North Indian, Mexican, Chinese",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+313,Burger King,2.8,166,400.0,3,No,Yes,Indiranagar,Bar,Dine-out,Steak,"Chinese, Italian, Fast Food",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+314,Onesta,2.0,1478,600.0,5,Yes,Yes,Jayanagar,Cafe,Delivery,Steak,"Beverages, Fast Food, Thai, Italian, Chinese",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+315,Leon Grill,2.6,1257,2000.0,3,No,Yes,MG Road,Bar,Pubs and bars,Biryani,"Thai, Continental, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+316,Leon Grill,4.9,1442,800.0,1,No,No,HSR Layout,Fine Dining,Dine-out,Dosa,North Indian,True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+317,Resto_93,2.9,1270,800.0,5,Yes,Yes,MG Road,Bar,Drinks & nightlife,Sushi,"Desserts, Continental, North Indian, Mexican, Thai",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+318,McDonald's,4.4,27,200.0,1,No,Yes,JP Nagar,Casual Dining,Cafes,Dosa,Thai,True,False,Good (4.0–4.4),3,Budget (<₹300),1,Single Cuisine,1,Low (<100),1
+319,Nandhana Palace,4.7,838,600.0,1,No,Yes,Indiranagar,Fine Dining,Cafes,Burgers,Desserts,True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+320,KFC,4.1,93,400.0,2,Yes,Yes,JP Nagar,Pub,Buffet,Steak,"South Indian, Desserts",True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Dual Cuisine,2,Low (<100),1
+321,Resto_23,4.9,156,2500.0,4,No,Yes,Indiranagar,Pub,Delivery,Dosa,"Thai, Fast Food, Mexican, Continental",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+322,Resto_693,3.6,518,200.0,5,Yes,No,MG Road,Quick Service Restaurant,Buffet,Pizza,"Fast Food, Continental, Desserts, Chinese, Mexican",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+323,Resto_871,3.5,1685,1000.0,5,No,Yes,Whitefield,Quick Service Restaurant,Dine-out,Sushi,"Mexican, Italian, South Indian, Fast Food, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+324,Resto_749,3.0,1826,1200.0,3,Yes,No,HSR Layout,Cafe,Buffet,Dosa,"Desserts, Italian, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+325,Resto_393,4.2,17,400.0,5,Yes,No,Indiranagar,Cafe,Cafes,Steak,"Desserts, Thai, South Indian, Italian, Beverages",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Low (<100),1
+326,Resto_621,4.3,1423,3000.0,5,No,No,Whitefield,Fine Dining,Dine-out,Burgers,"Continental, North Indian, Chinese, Desserts, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+327,Empire Restaurant,3.8,2432,200.0,1,No,No,Koramangala,Fine Dining,Cafes,Salad,North Indian,False,False,Average (3.0–3.9),2,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+328,Resto_217,2.6,2808,3000.0,4,No,No,Koramangala,Quick Service Restaurant,Buffet,Pizza,"Chinese, Beverages, Continental, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+329,KFC,3.0,2230,200.0,5,Yes,No,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"Beverages, Thai, Mexican, South Indian, Chinese",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+330,Pizza Hut,4.2,2586,200.0,3,Yes,Yes,JP Nagar,Fine Dining,Dine-out,Burgers,"Fast Food, Thai, Beverages",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+331,Resto_55,4.7,931,2000.0,1,Yes,Yes,Indiranagar,Bakery,Delivery,Biryani,Chinese,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+332,Pizza Hut,2.9,68,3000.0,1,No,No,JP Nagar,Quick Service Restaurant,Drinks & nightlife,Salad,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Low (<100),1
+333,Resto_197,4.0,396,2500.0,3,No,Yes,Indiranagar,Fine Dining,Buffet,Steak,"Beverages, Mexican, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+334,Resto_176,2.8,1244,2500.0,3,No,Yes,HSR Layout,Bakery,Delivery,Pasta,"Fast Food, Desserts, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+335,Resto_306,2.9,2053,1500.0,1,No,No,Whitefield,Bar,Dine-out,Dosa,Continental,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+336,Nandhana Palace,3.1,2401,400.0,2,Yes,Yes,Koramangala,Quick Service Restaurant,Dine-out,Burgers,"South Indian, Desserts",False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Dual Cuisine,2,Very High (1K+),4
+337,Leon Grill,3.2,1676,2500.0,5,No,Yes,Marathahalli,Bar,Drinks & nightlife,Sushi,"Thai, North Indian, Desserts, Chinese, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+338,Resto_99,4.8,1309,2500.0,1,No,Yes,JP Nagar,Fine Dining,Pubs and bars,Pasta,Beverages,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+339,Burger King,4.4,6,1500.0,4,No,Yes,Indiranagar,Casual Dining,Pubs and bars,Pasta,"Beverages, Mexican, Continental, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+340,Resto_410,2.8,2255,200.0,1,Yes,No,Jayanagar,Fine Dining,Buffet,Sushi,Desserts,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+341,Pizza Hut,4.4,2913,600.0,1,No,No,Indiranagar,Bar,Pubs and bars,Salad,South Indian,True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+342,Nandhana Palace,2.2,1170,2500.0,1,Yes,Yes,Marathahalli,Bar,Cafes,Salad,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+343,Resto_920,2.4,2360,200.0,1,No,No,HSR Layout,Pub,Buffet,Dosa,Italian,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+344,Pizza Hut,3.6,1550,1000.0,4,No,Yes,Indiranagar,Casual Dining,Buffet,Steak,"Italian, Fast Food, Chinese, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+345,Resto_156,2.6,1572,400.0,4,No,Yes,Marathahalli,Bakery,Delivery,Dosa,"Mexican, Desserts, Beverages, Chinese",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+346,Resto_950,3.8,1208,800.0,5,Yes,Yes,Jayanagar,Pub,Pubs and bars,Sushi,"Continental, Mexican, Fast Food, Chinese, North Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+347,Resto_993,4.3,1515,200.0,5,Yes,No,Indiranagar,Cafe,Cafes,Dosa,"Chinese, Beverages, Mexican, South Indian, Desserts",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+348,Resto_692,2.0,789,1500.0,4,No,Yes,Whitefield,Quick Service Restaurant,Buffet,Pizza,"Fast Food, Continental, Thai, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+349,Resto_424,2.9,523,1000.0,3,No,Yes,Marathahalli,Bar,Cafes,Sushi,"Thai, Mexican, Continental",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+350,KFC,4.3,2928,2500.0,4,No,No,Jayanagar,Fine Dining,Delivery,Salad,"Beverages, Italian, Chinese, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+351,Nandhana Palace,3.5,763,2500.0,4,No,No,HSR Layout,Pub,Pubs and bars,Steak,"Beverages, North Indian, Fast Food, Chinese",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+352,McDonald's,4.2,1117,800.0,2,Yes,Yes,Marathahalli,Pub,Cafes,Biryani,"Mexican, Chinese",True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+353,Resto_208,4.2,232,1000.0,3,No,Yes,MG Road,Fine Dining,Cafes,Steak,"South Indian, North Indian, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+354,Pizza Hut,3.4,1162,2500.0,5,No,Yes,Whitefield,Quick Service Restaurant,Dine-out,Pizza,"Italian, Thai, Continental, Beverages, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+355,Resto_564,2.8,2382,2000.0,4,Yes,No,MG Road,Cafe,Dine-out,Salad,"Italian, Mexican, Thai, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+356,Nandhana Palace,3.0,2283,400.0,1,No,No,Whitefield,Quick Service Restaurant,Drinks & nightlife,Pasta,Mexican,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+357,McDonald's,4.0,2936,2500.0,2,Yes,Yes,Koramangala,Fine Dining,Dine-out,Pasta,"Beverages, South Indian",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+358,KFC,4.4,1782,1200.0,2,No,Yes,Indiranagar,Fine Dining,Dine-out,Biryani,"North Indian, Desserts",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+359,McDonald's,2.2,2593,600.0,5,Yes,No,Indiranagar,Pub,Dine-out,Dosa,"Italian, Thai, Beverages, Desserts, Mexican",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+360,Resto_747,3.8,1536,1000.0,1,No,Yes,Koramangala,Casual Dining,Delivery,Dosa,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+361,Nandhana Palace,4.5,2198,600.0,5,No,No,Marathahalli,Cafe,Cafes,Pizza,"North Indian, Continental, Desserts, Italian, South Indian",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+362,Onesta,2.1,2117,2500.0,4,No,No,Indiranagar,Bakery,Dine-out,Pizza,"Mexican, Beverages, North Indian, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+363,Resto_536,3.5,1489,1000.0,1,Yes,Yes,Jayanagar,Bakery,Pubs and bars,Dosa,Italian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+364,McDonald's,4.7,975,3000.0,5,No,Yes,HSR Layout,Casual Dining,Delivery,Burgers,"North Indian, Italian, Mexican, Thai, Continental",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+365,McDonald's,2.5,2484,1000.0,3,No,No,Indiranagar,Bar,Delivery,Pizza,"South Indian, Beverages, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+366,McDonald's,3.5,522,2500.0,3,Yes,Yes,Whitefield,Casual Dining,Drinks & nightlife,Pizza,"Beverages, North Indian, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+367,Resto_506,4.2,2062,400.0,1,No,No,Koramangala,Cafe,Buffet,Burgers,Fast Food,True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+368,Nandhana Palace,2.5,720,200.0,4,Yes,Yes,Koramangala,Bar,Drinks & nightlife,Sushi,"Desserts, South Indian, Continental, North Indian",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+369,Leon Grill,4.3,779,200.0,4,No,Yes,Indiranagar,Casual Dining,Cafes,Biryani,"Thai, Mexican, Beverages, Italian",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+370,Onesta,4.5,1593,800.0,5,Yes,No,JP Nagar,Cafe,Dine-out,Pizza,"Italian, North Indian, Mexican, Beverages, South Indian",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+371,Resto_204,3.8,507,2000.0,3,No,No,Koramangala,Cafe,Dine-out,Sushi,"Desserts, Fast Food, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+372,KFC,4.2,2377,2000.0,3,No,Yes,Koramangala,Bar,Dine-out,Pasta,"Desserts, South Indian, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+373,McDonald's,3.7,718,3000.0,3,Yes,No,MG Road,Quick Service Restaurant,Buffet,Pasta,"South Indian, Fast Food, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+374,KFC,4.8,2048,400.0,5,No,Yes,Indiranagar,Bar,Buffet,Steak,"Thai, South Indian, Italian, Desserts, Fast Food",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+375,Pizza Hut,2.0,1456,2500.0,3,No,Yes,HSR Layout,Fine Dining,Pubs and bars,Steak,"South Indian, Continental, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+376,KFC,3.1,1395,800.0,5,Yes,Yes,HSR Layout,Bar,Delivery,Salad,"Mexican, Fast Food, Thai, Continental, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+377,Resto_743,4.7,861,600.0,2,No,Yes,Jayanagar,Quick Service Restaurant,Buffet,Sushi,"Italian, Mexican",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+378,Resto_483,3.1,1532,2500.0,4,Yes,Yes,JP Nagar,Pub,Dine-out,Sushi,"Italian, North Indian, Fast Food, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+379,Resto_365,2.6,1929,1500.0,4,No,Yes,Marathahalli,Casual Dining,Pubs and bars,Burgers,"South Indian, Italian, Desserts, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+380,Resto_910,4.4,978,2500.0,4,Yes,Yes,MG Road,Casual Dining,Buffet,Dosa,"North Indian, Chinese, Continental, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+381,Empire Restaurant,4.0,39,800.0,4,Yes,No,JP Nagar,Casual Dining,Pubs and bars,Pasta,"Continental, Chinese, Italian, Fast Food",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Low (<100),1
+382,Resto_13,3.2,240,1000.0,1,No,No,Jayanagar,Bakery,Cafes,Dosa,Mexican,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+383,Resto_891,2.5,414,2500.0,5,Yes,No,Jayanagar,Fine Dining,Drinks & nightlife,Steak,"Continental, North Indian, Beverages, Fast Food, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+384,KFC,3.8,1753,200.0,2,Yes,No,Jayanagar,Pub,Buffet,Dosa,"Italian, Fast Food",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+385,Resto_829,3.2,53,3000.0,2,Yes,No,Whitefield,Fine Dining,Buffet,Pasta,"Thai, Continental",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Low (<100),1
+386,Resto_51,3.7,559,200.0,4,Yes,No,Indiranagar,Quick Service Restaurant,Dine-out,Salad,"Thai, Beverages, Continental, Mexican",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+387,Burger King,2.1,2057,400.0,1,No,Yes,JP Nagar,Bar,Pubs and bars,Biryani,Desserts,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+388,Resto_815,4.7,454,3000.0,3,Yes,No,HSR Layout,Fine Dining,Buffet,Biryani,"Continental, Chinese, Thai",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+389,Leon Grill,4.7,2989,2500.0,3,No,No,HSR Layout,Fine Dining,Delivery,Burgers,"Mexican, Thai, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+390,Burger King,4.8,375,1000.0,4,Yes,Yes,HSR Layout,Bakery,Dine-out,Biryani,"Desserts, Thai, South Indian, Fast Food",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+391,Resto_445,4.2,26,1000.0,4,Yes,No,HSR Layout,Bar,Pubs and bars,Sushi,"Thai, Continental, South Indian, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+392,Resto_31,4.5,1716,2000.0,2,No,No,HSR Layout,Bakery,Pubs and bars,Steak,"Continental, Mexican",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+393,Resto_833,3.8,2301,3000.0,3,Yes,No,Jayanagar,Bar,Buffet,Burgers,"Thai, Desserts, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+394,Resto_685,4.6,2184,1500.0,1,No,No,HSR Layout,Bakery,Dine-out,Salad,Desserts,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+395,Pizza Hut,2.6,1162,1200.0,3,Yes,Yes,Koramangala,Bakery,Pubs and bars,Dosa,"South Indian, Desserts, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+396,Burger King,4.4,2949,2000.0,5,No,Yes,JP Nagar,Bakery,Buffet,Burgers,"Fast Food, Beverages, North Indian, Continental, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+397,Empire Restaurant,3.4,1322,400.0,4,Yes,Yes,JP Nagar,Pub,Cafes,Pasta,"Fast Food, North Indian, Thai, Desserts",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+398,Resto_402,3.1,2391,1200.0,3,Yes,Yes,Koramangala,Bar,Delivery,Sushi,"Mexican, Chinese, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+399,Resto_20,2.1,1493,1200.0,2,No,Yes,Koramangala,Quick Service Restaurant,Dine-out,Pasta,"Italian, Chinese",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+400,Onesta,4.9,2353,1500.0,2,No,No,Whitefield,Bakery,Buffet,Biryani,"Beverages, Continental",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+401,McDonald's,4.2,1176,1000.0,1,Yes,No,Whitefield,Cafe,Delivery,Pizza,Italian,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+402,Resto_157,3.6,2028,2500.0,1,No,Yes,Indiranagar,Pub,Pubs and bars,Biryani,Continental,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+403,Nandhana Palace,3.1,1882,600.0,2,No,No,Koramangala,Casual Dining,Pubs and bars,Dosa,"Beverages, Continental",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+404,Nandhana Palace,4.0,1124,200.0,4,No,No,JP Nagar,Pub,Cafes,Pizza,"Beverages, Italian, Fast Food, Continental",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+405,Leon Grill,4.8,2852,1200.0,2,No,Yes,MG Road,Fine Dining,Drinks & nightlife,Pizza,"Thai, South Indian",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+406,Onesta,3.6,1865,800.0,2,No,No,JP Nagar,Bar,Drinks & nightlife,Biryani,"Italian, Mexican",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+407,KFC,4.8,1854,2500.0,4,No,No,Jayanagar,Cafe,Dine-out,Burgers,"Fast Food, Beverages, Continental, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+408,Resto_220,2.3,715,400.0,3,No,No,Koramangala,Bar,Dine-out,Biryani,"Thai, Fast Food, Mexican",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+409,Resto_716,4.8,457,3000.0,5,No,No,Jayanagar,Bakery,Cafes,Salad,"Mexican, Chinese, South Indian, North Indian, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+410,KFC,2.8,2719,800.0,2,No,Yes,JP Nagar,Casual Dining,Cafes,Burgers,"Continental, Italian",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+411,Resto_54,4.8,1386,2500.0,1,Yes,Yes,MG Road,Fine Dining,Buffet,Salad,Thai,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+412,Resto_461,2.7,495,2000.0,2,Yes,No,Koramangala,Cafe,Delivery,Steak,"Fast Food, Italian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+413,KFC,2.3,2061,1000.0,1,Yes,No,Whitefield,Cafe,Cafes,Sushi,North Indian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+414,Leon Grill,2.0,2873,2000.0,1,No,Yes,HSR Layout,Cafe,Buffet,Salad,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+415,Onesta,2.6,396,1500.0,1,Yes,Yes,Koramangala,Quick Service Restaurant,Dine-out,Salad,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+416,Resto_294,3.6,1329,2500.0,4,No,No,JP Nagar,Bakery,Cafes,Sushi,"Thai, Italian, Beverages, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+417,Resto_524,4.1,656,400.0,3,Yes,Yes,JP Nagar,Bakery,Delivery,Salad,"Italian, Continental, Desserts",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+418,Empire Restaurant,3.1,2617,800.0,1,Yes,Yes,JP Nagar,Bar,Cafes,Biryani,Beverages,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+419,Nandhana Palace,2.4,1760,600.0,5,Yes,Yes,MG Road,Pub,Cafes,Salad,"North Indian, Mexican, Fast Food, Continental, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+420,Resto_967,3.6,601,200.0,1,No,No,JP Nagar,Pub,Dine-out,Burgers,Continental,False,False,Average (3.0–3.9),2,Budget (<₹300),1,Single Cuisine,1,High (500–1K),3
+421,Nandhana Palace,2.1,2565,800.0,3,Yes,No,JP Nagar,Bar,Buffet,Sushi,"Italian, Chinese, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+422,Resto_972,2.4,2406,2000.0,5,Yes,No,Whitefield,Bar,Pubs and bars,Biryani,"Continental, North Indian, Beverages, Mexican, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+423,McDonald's,3.1,2938,1000.0,5,Yes,Yes,MG Road,Fine Dining,Pubs and bars,Sushi,"Mexican, Italian, Beverages, South Indian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+424,Resto_714,4.0,435,400.0,1,No,Yes,Marathahalli,Bar,Dine-out,Biryani,Thai,True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Single Cuisine,1,Medium (100–500),2
+425,Resto_894,2.6,621,200.0,5,Yes,Yes,MG Road,Pub,Dine-out,Pizza,"Continental, Italian, North Indian, Desserts, Chinese",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+426,Resto_733,4.1,1002,1000.0,3,No,Yes,Whitefield,Quick Service Restaurant,Dine-out,Pasta,"Desserts, Thai, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+427,Empire Restaurant,2.4,2312,3000.0,5,Yes,No,HSR Layout,Casual Dining,Buffet,Pasta,"Italian, Fast Food, Beverages, South Indian, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+428,Resto_592,2.9,2760,3000.0,5,No,Yes,MG Road,Quick Service Restaurant,Cafes,Burgers,"North Indian, Desserts, South Indian, Thai, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+429,Resto_122,2.6,547,2500.0,4,No,No,Marathahalli,Cafe,Pubs and bars,Burgers,"Fast Food, Thai, Mexican, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+430,Pizza Hut,3.6,641,800.0,4,Yes,Yes,Koramangala,Bakery,Delivery,Salad,"Fast Food, Desserts, Continental, North Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+431,Nandhana Palace,3.4,656,3000.0,2,Yes,No,HSR Layout,Bakery,Dine-out,Pizza,"Mexican, Fast Food",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+432,Pizza Hut,3.3,339,800.0,5,Yes,No,Jayanagar,Bakery,Buffet,Pasta,"Italian, South Indian, Fast Food, Mexican, North Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+433,McDonald's,3.8,2650,800.0,5,No,No,Indiranagar,Quick Service Restaurant,Pubs and bars,Steak,"Thai, Chinese, Desserts, Mexican, South Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+434,Resto_413,4.0,462,600.0,4,Yes,No,JP Nagar,Pub,Delivery,Dosa,"Desserts, Italian, Continental, Mexican",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+435,Resto_259,3.6,2312,2500.0,3,No,No,JP Nagar,Pub,Drinks & nightlife,Pasta,"Mexican, Italian, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+436,Burger King,4.7,1697,1500.0,4,Yes,Yes,Jayanagar,Pub,Drinks & nightlife,Biryani,"Fast Food, South Indian, Italian, Chinese",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+437,Onesta,4.8,260,3000.0,5,No,No,Marathahalli,Bakery,Pubs and bars,Salad,"Beverages, Desserts, Mexican, Continental, Chinese",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+438,Onesta,2.9,339,400.0,2,Yes,Yes,JP Nagar,Pub,Delivery,Burgers,"Italian, Chinese",False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Dual Cuisine,2,Medium (100–500),2
+439,Leon Grill,3.5,481,200.0,2,No,Yes,Indiranagar,Bakery,Drinks & nightlife,Steak,"Fast Food, Beverages",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Medium (100–500),2
+440,McDonald's,3.3,1122,2000.0,2,Yes,Yes,Indiranagar,Casual Dining,Pubs and bars,Biryani,"South Indian, Thai",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+441,Resto_655,2.1,1424,1200.0,3,No,Yes,Koramangala,Pub,Pubs and bars,Steak,"Continental, Italian, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+442,Resto_127,4.7,2969,400.0,4,No,Yes,Indiranagar,Casual Dining,Buffet,Salad,"Fast Food, North Indian, Italian, Chinese",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+443,Onesta,3.0,1102,3000.0,4,No,Yes,JP Nagar,Quick Service Restaurant,Delivery,Burgers,"South Indian, Fast Food, Italian, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+444,Resto_140,4.1,1631,3000.0,2,Yes,Yes,Indiranagar,Quick Service Restaurant,Cafes,Sushi,"Fast Food, Italian",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+445,Burger King,3.7,676,400.0,5,No,No,Marathahalli,Bakery,Delivery,Biryani,"Fast Food, Continental, Italian, North Indian, Beverages",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+446,Empire Restaurant,4.8,1352,2500.0,1,Yes,No,JP Nagar,Fine Dining,Cafes,Sushi,Continental,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+447,Pizza Hut,4.8,2315,200.0,4,Yes,No,JP Nagar,Casual Dining,Dine-out,Salad,"Desserts, Italian, Beverages, South Indian",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+448,KFC,2.8,2803,600.0,5,Yes,No,JP Nagar,Cafe,Buffet,Steak,"Thai, Desserts, South Indian, Beverages, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+449,Resto_859,2.3,2800,2000.0,1,No,Yes,Jayanagar,Pub,Drinks & nightlife,Salad,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+450,Resto_487,3.0,1847,1500.0,4,Yes,No,Marathahalli,Bakery,Drinks & nightlife,Burgers,"Thai, Desserts, Fast Food, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+451,Resto_263,2.3,1130,400.0,4,Yes,Yes,MG Road,Quick Service Restaurant,Drinks & nightlife,Sushi,"Mexican, Italian, North Indian, Thai",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+452,Resto_369,2.3,1965,600.0,4,No,Yes,Whitefield,Cafe,Drinks & nightlife,Pasta,"Fast Food, North Indian, Desserts, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+453,Burger King,4.6,604,1200.0,4,Yes,No,Marathahalli,Fine Dining,Drinks & nightlife,Salad,"Beverages, South Indian, Desserts, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+454,Leon Grill,2.7,2543,1000.0,3,Yes,Yes,Jayanagar,Bar,Dine-out,Sushi,"North Indian, Thai, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+455,Resto_56,3.2,1000,400.0,2,Yes,No,MG Road,Pub,Cafes,Burgers,"South Indian, Fast Food",False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Dual Cuisine,2,Very High (1K+),4
+456,Leon Grill,4.2,2634,800.0,5,No,Yes,JP Nagar,Fine Dining,Pubs and bars,Biryani,"North Indian, Mexican, South Indian, Thai, Beverages",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+457,Resto_546,3.2,1552,800.0,1,Yes,No,Jayanagar,Quick Service Restaurant,Drinks & nightlife,Dosa,Thai,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+458,Resto_690,3.5,837,600.0,5,No,Yes,JP Nagar,Pub,Drinks & nightlife,Biryani,"Continental, Desserts, Beverages, Chinese, South Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+459,Resto_740,3.6,880,800.0,5,Yes,No,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"North Indian, Mexican, Chinese, Thai, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+460,Onesta,2.9,320,2000.0,3,No,No,HSR Layout,Cafe,Buffet,Pizza,"South Indian, Mexican, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+461,Resto_987,3.5,146,2000.0,3,No,No,Marathahalli,Casual Dining,Delivery,Pasta,"South Indian, Italian, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+462,Resto_348,4.0,278,400.0,1,Yes,No,Koramangala,Bakery,Pubs and bars,Burgers,Beverages,True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Single Cuisine,1,Medium (100–500),2
+463,Leon Grill,4.7,1686,200.0,2,No,Yes,HSR Layout,Quick Service Restaurant,Cafes,Burgers,"Chinese, Mexican",True,False,Excellent (4.5+),4,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+464,Onesta,4.4,1366,1200.0,1,Yes,Yes,HSR Layout,Quick Service Restaurant,Drinks & nightlife,Pizza,Chinese,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+465,KFC,4.1,255,2000.0,2,No,No,Jayanagar,Pub,Cafes,Pasta,"Beverages, Thai",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+466,Resto_286,3.7,2829,2000.0,5,Yes,Yes,Marathahalli,Fine Dining,Delivery,Biryani,"South Indian, Thai, Chinese, Desserts, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+467,Resto_827,3.3,2710,2000.0,5,Yes,No,Jayanagar,Cafe,Delivery,Burgers,"South Indian, Italian, Chinese, North Indian, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+468,Nandhana Palace,3.3,1728,2500.0,4,Yes,Yes,Jayanagar,Quick Service Restaurant,Dine-out,Pizza,"Italian, Chinese, Desserts, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+469,McDonald's,4.3,1741,2000.0,1,No,No,MG Road,Quick Service Restaurant,Drinks & nightlife,Biryani,Continental,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+470,Resto_322,2.6,2520,1200.0,1,No,Yes,MG Road,Bakery,Pubs and bars,Biryani,Thai,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+471,Resto_591,3.6,658,3000.0,5,No,No,MG Road,Quick Service Restaurant,Delivery,Sushi,"Mexican, North Indian, Italian, Beverages, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+472,Empire Restaurant,2.8,2521,3000.0,2,Yes,Yes,Marathahalli,Cafe,Pubs and bars,Steak,"Thai, Continental",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+473,Resto_115,4.0,1555,1000.0,3,No,No,MG Road,Bar,Cafes,Sushi,"South Indian, Continental, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+474,Burger King,2.6,1736,3000.0,2,No,No,Jayanagar,Pub,Cafes,Dosa,"Continental, Fast Food",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+475,Resto_47,3.3,1139,1500.0,4,Yes,No,Jayanagar,Pub,Drinks & nightlife,Pasta,"Desserts, Chinese, Fast Food, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+476,McDonald's,3.2,867,3000.0,3,Yes,No,Marathahalli,Quick Service Restaurant,Delivery,Biryani,"Continental, Thai, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+477,Empire Restaurant,3.4,617,400.0,1,No,Yes,Koramangala,Bakery,Dine-out,Biryani,Thai,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,High (500–1K),3
+478,McDonald's,3.0,1870,1000.0,1,No,No,Koramangala,Casual Dining,Drinks & nightlife,Sushi,South Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+479,Resto_626,4.5,716,1000.0,3,No,No,Whitefield,Fine Dining,Buffet,Sushi,"Thai, Mexican, Beverages",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+480,Burger King,3.3,500,200.0,4,No,No,Whitefield,Bakery,Dine-out,Biryani,"Italian, South Indian, North Indian, Desserts",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,High (500–1K),3
+481,Nandhana Palace,2.6,696,2500.0,4,Yes,Yes,MG Road,Bar,Delivery,Pasta,"Chinese, Continental, Beverages, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+482,Leon Grill,2.5,1652,200.0,2,No,No,Koramangala,Cafe,Drinks & nightlife,Pizza,"South Indian, Italian",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+483,Burger King,4.4,656,1500.0,1,No,No,Whitefield,Pub,Pubs and bars,Salad,Thai,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+484,McDonald's,3.5,1076,2500.0,1,No,Yes,Koramangala,Pub,Cafes,Dosa,Italian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+485,Nandhana Palace,4.4,1195,600.0,1,Yes,Yes,JP Nagar,Fine Dining,Drinks & nightlife,Pizza,North Indian,True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+486,Onesta,2.3,2798,600.0,3,Yes,Yes,Jayanagar,Pub,Buffet,Biryani,"Fast Food, South Indian, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+487,Resto_945,3.7,1952,2500.0,5,Yes,Yes,Whitefield,Bakery,Cafes,Sushi,"Chinese, South Indian, Beverages, Mexican, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+488,Resto_146,3.8,1349,3000.0,4,Yes,No,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Salad,"Fast Food, South Indian, Continental, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+489,Onesta,2.6,586,2000.0,4,Yes,No,Koramangala,Cafe,Dine-out,Burgers,"Chinese, Continental, Desserts, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+490,Empire Restaurant,2.1,1366,2500.0,3,Yes,No,Jayanagar,Fine Dining,Buffet,Pasta,"South Indian, Desserts, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+491,Leon Grill,4.7,207,1500.0,4,Yes,No,Jayanagar,Pub,Drinks & nightlife,Pasta,"Mexican, Desserts, North Indian, Italian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+492,Resto_735,2.1,866,2500.0,5,No,No,Whitefield,Cafe,Pubs and bars,Sushi,"North Indian, Continental, Thai, Desserts, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+493,KFC,4.6,2340,600.0,3,No,Yes,Jayanagar,Bar,Buffet,Salad,"Continental, Beverages, Chinese",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+494,Empire Restaurant,4.6,362,1200.0,2,Yes,No,Koramangala,Bakery,Dine-out,Pizza,"Desserts, Chinese",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+495,Resto_704,2.5,816,2000.0,3,No,No,Jayanagar,Quick Service Restaurant,Pubs and bars,Sushi,"Desserts, Continental, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+496,McDonald's,2.3,2759,3000.0,5,Yes,No,JP Nagar,Casual Dining,Pubs and bars,Salad,"South Indian, Desserts, Thai, Fast Food, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+497,Onesta,2.8,2302,3000.0,1,Yes,Yes,Whitefield,Cafe,Pubs and bars,Burgers,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+498,Resto_163,4.5,1807,1000.0,4,No,Yes,Marathahalli,Casual Dining,Delivery,Dosa,"Italian, South Indian, Continental, Chinese",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+499,Resto_516,3.5,2183,3000.0,3,No,No,MG Road,Pub,Drinks & nightlife,Pasta,"Mexican, Chinese, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+500,Resto_644,3.2,2238,800.0,2,Yes,Yes,Indiranagar,Quick Service Restaurant,Drinks & nightlife,Sushi,"Beverages, Desserts",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+501,Resto_103,3.8,382,200.0,5,No,Yes,Jayanagar,Pub,Delivery,Pizza,"South Indian, Fast Food, Thai, Mexican, Continental",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+502,Resto_98,3.4,1585,2000.0,3,Yes,Yes,Indiranagar,Quick Service Restaurant,Cafes,Pizza,"Desserts, Italian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+503,Resto_272,4.5,2117,400.0,4,No,Yes,JP Nagar,Bar,Drinks & nightlife,Burgers,"Continental, Fast Food, North Indian, Italian",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+504,Resto_508,2.8,97,2500.0,3,Yes,No,HSR Layout,Bar,Buffet,Burgers,"Thai, Italian, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+505,Resto_434,3.3,2745,600.0,3,No,No,Marathahalli,Pub,Cafes,Pizza,"Thai, South Indian, Italian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+506,Resto_763,3.3,2419,1200.0,2,No,No,Whitefield,Bar,Pubs and bars,Steak,"Thai, Mexican",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+507,Resto_482,4.6,1386,600.0,4,Yes,No,HSR Layout,Quick Service Restaurant,Delivery,Pizza,"Italian, Thai, Beverages, Desserts",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+508,Leon Grill,2.0,2014,1000.0,1,No,No,Marathahalli,Quick Service Restaurant,Dine-out,Sushi,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+509,Pizza Hut,4.3,630,2000.0,4,No,No,Whitefield,Quick Service Restaurant,Delivery,Biryani,"Chinese, Continental, Mexican, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+510,McDonald's,2.6,182,1500.0,1,No,No,Marathahalli,Casual Dining,Cafes,Burgers,Desserts,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+511,Pizza Hut,4.4,261,800.0,4,Yes,No,Indiranagar,Casual Dining,Delivery,Sushi,"Fast Food, Italian, Chinese, Mexican",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+512,Resto_138,4.5,2677,200.0,4,Yes,No,Koramangala,Casual Dining,Cafes,Salad,"Mexican, Fast Food, Desserts, North Indian",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+513,Resto_299,3.7,368,1200.0,3,No,No,HSR Layout,Bakery,Drinks & nightlife,Steak,"Mexican, South Indian, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+514,Empire Restaurant,4.3,1106,400.0,4,Yes,Yes,Jayanagar,Casual Dining,Drinks & nightlife,Pizza,"Thai, Chinese, Desserts, Continental",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+515,Onesta,4.3,1736,2000.0,5,No,No,MG Road,Cafe,Delivery,Sushi,"Fast Food, Chinese, South Indian, Beverages, Desserts",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+516,Resto_864,3.6,2282,3000.0,1,Yes,No,Whitefield,Bakery,Dine-out,Burgers,South Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+517,KFC,3.7,373,600.0,4,No,No,Whitefield,Fine Dining,Cafes,Steak,"Thai, Continental, Mexican, Beverages",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+518,Resto_801,3.4,520,1500.0,4,Yes,Yes,Koramangala,Bakery,Cafes,Burgers,"Chinese, Fast Food, Italian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+519,Nandhana Palace,2.1,145,2000.0,2,No,Yes,Marathahalli,Pub,Delivery,Biryani,"Thai, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+520,Pizza Hut,4.2,1218,1500.0,2,No,Yes,HSR Layout,Bar,Cafes,Pizza,"Desserts, Thai",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+521,Resto_353,3.7,2111,1500.0,4,Yes,No,Marathahalli,Bakery,Buffet,Pizza,"Mexican, Chinese, Italian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+522,Resto_553,4.3,422,200.0,5,No,Yes,Jayanagar,Cafe,Cafes,Pasta,"South Indian, Italian, Chinese, Desserts, Beverages",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+523,Onesta,2.1,2062,3000.0,2,Yes,No,HSR Layout,Bar,Drinks & nightlife,Sushi,"Thai, North Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+524,Resto_378,2.4,1836,2000.0,3,Yes,No,Jayanagar,Pub,Dine-out,Sushi,"Chinese, North Indian, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+525,Leon Grill,2.3,963,1200.0,5,Yes,Yes,Marathahalli,Pub,Dine-out,Sushi,"Thai, Mexican, Italian, Fast Food, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+526,Empire Restaurant,3.9,2703,1000.0,1,Yes,No,JP Nagar,Bar,Cafes,Burgers,North Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+527,McDonald's,3.5,2636,400.0,3,Yes,No,Indiranagar,Bar,Dine-out,Sushi,"Italian, Chinese, Beverages",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+528,Resto_164,2.9,2864,200.0,1,Yes,Yes,HSR Layout,Bakery,Buffet,Pasta,Chinese,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+529,Onesta,2.9,607,1500.0,3,No,Yes,Indiranagar,Cafe,Cafes,Dosa,"Fast Food, Beverages, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+530,Onesta,4.9,1484,3000.0,5,Yes,Yes,Marathahalli,Pub,Drinks & nightlife,Pizza,"South Indian, Desserts, North Indian, Italian, Thai",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+531,Resto_499,2.4,2745,2000.0,4,No,Yes,Marathahalli,Bakery,Dine-out,Pasta,"Chinese, Fast Food, Italian, Thai",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+532,Resto_637,4.2,985,400.0,5,Yes,Yes,Jayanagar,Pub,Pubs and bars,Sushi,"Italian, Desserts, Beverages, South Indian, Mexican",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+533,Resto_58,4.5,436,1500.0,5,No,Yes,HSR Layout,Bakery,Drinks & nightlife,Salad,"Thai, Continental, Beverages, North Indian, Fast Food",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+534,Resto_940,3.8,1823,800.0,3,Yes,No,Whitefield,Quick Service Restaurant,Delivery,Salad,"Fast Food, Italian, North Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+535,Leon Grill,2.0,930,800.0,4,No,No,Marathahalli,Quick Service Restaurant,Dine-out,Biryani,"Mexican, Desserts, Beverages, South Indian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+536,Empire Restaurant,2.5,2448,3000.0,5,No,No,MG Road,Bar,Buffet,Pizza,"Fast Food, Mexican, Continental, Beverages, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+537,Leon Grill,4.0,1929,200.0,5,No,No,Indiranagar,Casual Dining,Pubs and bars,Dosa,"Chinese, North Indian, Continental, Fast Food, Beverages",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+538,Leon Grill,2.2,967,600.0,1,Yes,Yes,HSR Layout,Bakery,Cafes,Biryani,Italian,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+539,McDonald's,3.0,967,1000.0,1,No,Yes,Koramangala,Fine Dining,Pubs and bars,Dosa,Desserts,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+540,Nandhana Palace,4.3,391,200.0,5,Yes,No,JP Nagar,Fine Dining,Drinks & nightlife,Pasta,"Continental, Beverages, Fast Food, Desserts, North Indian",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+541,McDonald's,4.5,583,800.0,2,Yes,No,Jayanagar,Cafe,Pubs and bars,Salad,"Fast Food, Continental",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+542,Onesta,3.2,2309,200.0,4,Yes,No,Koramangala,Pub,Cafes,Biryani,"Continental, North Indian, Mexican, South Indian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+543,KFC,3.6,2498,1000.0,1,No,No,Marathahalli,Cafe,Drinks & nightlife,Steak,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+544,Resto_233,4.0,2301,200.0,5,No,Yes,HSR Layout,Fine Dining,Pubs and bars,Steak,"Mexican, Italian, Continental, Thai, Fast Food",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+545,Leon Grill,2.1,2627,1000.0,1,No,Yes,Jayanagar,Pub,Drinks & nightlife,Sushi,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+546,Empire Restaurant,3.6,653,1200.0,3,No,No,Indiranagar,Casual Dining,Drinks & nightlife,Biryani,"Italian, Fast Food, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+547,Pizza Hut,3.6,2466,1500.0,4,No,Yes,MG Road,Casual Dining,Cafes,Pasta,"Continental, South Indian, Italian, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+548,Resto_154,4.5,2528,1200.0,3,No,Yes,Jayanagar,Bar,Dine-out,Pizza,"Fast Food, Chinese, South Indian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+549,Resto_665,3.8,1838,3000.0,5,Yes,No,MG Road,Cafe,Drinks & nightlife,Dosa,"South Indian, Beverages, Italian, Mexican, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+550,McDonald's,2.2,128,1500.0,2,Yes,No,Whitefield,Bakery,Dine-out,Salad,"Desserts, Fast Food",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+551,Onesta,3.3,2528,1200.0,5,No,No,HSR Layout,Bar,Buffet,Steak,"Fast Food, Desserts, North Indian, Beverages, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+552,Resto_442,2.8,2772,3000.0,5,Yes,Yes,Jayanagar,Cafe,Drinks & nightlife,Salad,"North Indian, Chinese, Thai, Italian, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+553,Onesta,2.1,2415,200.0,2,Yes,No,Koramangala,Cafe,Buffet,Sushi,"Fast Food, Desserts",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+554,Leon Grill,3.2,1870,3000.0,5,Yes,Yes,Koramangala,Pub,Dine-out,Pasta,"Beverages, Continental, Italian, Desserts, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+555,Burger King,4.1,1037,2000.0,5,No,Yes,JP Nagar,Quick Service Restaurant,Delivery,Steak,"Chinese, Beverages, North Indian, Desserts, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+556,Nandhana Palace,4.1,2235,1200.0,4,No,No,Whitefield,Fine Dining,Delivery,Salad,"Continental, Thai, Desserts, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+557,Resto_387,4.5,2805,600.0,3,Yes,Yes,Whitefield,Quick Service Restaurant,Drinks & nightlife,Dosa,"Chinese, Beverages, Thai",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+558,McDonald's,4.1,2152,3000.0,4,No,No,Marathahalli,Fine Dining,Dine-out,Burgers,"Desserts, Continental, Mexican, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+559,Resto_203,3.5,2329,800.0,2,No,Yes,Koramangala,Cafe,Pubs and bars,Sushi,"Italian, North Indian",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+560,Resto_711,3.1,870,600.0,4,Yes,No,Marathahalli,Fine Dining,Drinks & nightlife,Steak,"Desserts, Italian, Chinese, Beverages",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+561,Resto_627,4.8,2043,3000.0,2,No,No,Jayanagar,Bakery,Cafes,Dosa,"Beverages, Continental",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+562,Empire Restaurant,2.5,1164,1200.0,5,Yes,No,Jayanagar,Bakery,Cafes,Pizza,"Thai, North Indian, Chinese, Mexican, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+563,McDonald's,4.3,2953,200.0,5,No,Yes,JP Nagar,Quick Service Restaurant,Drinks & nightlife,Steak,"South Indian, Continental, Italian, Mexican, Thai",True,True,Good (4.0–4.4),3,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+564,Resto_125,2.2,1933,1500.0,4,Yes,Yes,Koramangala,Quick Service Restaurant,Delivery,Steak,"South Indian, Fast Food, Mexican, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+565,Nandhana Palace,3.7,350,2000.0,4,No,Yes,Koramangala,Casual Dining,Delivery,Pizza,"Thai, Chinese, South Indian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+566,Leon Grill,4.4,223,400.0,2,Yes,Yes,MG Road,Quick Service Restaurant,Buffet,Salad,"Italian, Fast Food",True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Dual Cuisine,2,Medium (100–500),2
+567,Resto_753,3.9,820,600.0,5,Yes,No,JP Nagar,Fine Dining,Dine-out,Biryani,"South Indian, Italian, Fast Food, Chinese, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+568,McDonald's,4.5,2111,2000.0,1,Yes,No,Indiranagar,Fine Dining,Buffet,Pizza,Desserts,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+569,Leon Grill,2.0,2570,3000.0,5,No,Yes,Whitefield,Quick Service Restaurant,Drinks & nightlife,Sushi,"Thai, Beverages, Mexican, Chinese, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+570,Resto_908,4.9,2508,3000.0,1,No,No,HSR Layout,Bakery,Drinks & nightlife,Biryani,Desserts,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+571,Resto_147,4.0,2011,3000.0,4,No,No,HSR Layout,Quick Service Restaurant,Pubs and bars,Biryani,"Continental, Mexican, Thai, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+572,Resto_922,2.8,2420,200.0,3,No,No,HSR Layout,Casual Dining,Pubs and bars,Pasta,"South Indian, Fast Food, Chinese",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+573,Resto_192,2.1,1794,1500.0,4,No,Yes,MG Road,Cafe,Dine-out,Burgers,"Desserts, Mexican, Thai, Continental",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+574,Empire Restaurant,4.4,2897,600.0,2,Yes,Yes,Indiranagar,Cafe,Dine-out,Pasta,"Desserts, Fast Food",True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+575,Onesta,2.6,1090,800.0,4,No,Yes,Whitefield,Fine Dining,Cafes,Burgers,"Mexican, South Indian, Fast Food, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+576,Onesta,3.2,1206,800.0,1,Yes,Yes,Marathahalli,Cafe,Cafes,Pizza,North Indian,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+577,Burger King,4.9,2167,2500.0,1,Yes,No,Whitefield,Pub,Drinks & nightlife,Pizza,Chinese,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+578,Onesta,4.4,98,1500.0,2,Yes,Yes,Jayanagar,Casual Dining,Cafes,Pasta,"Beverages, Fast Food",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Low (<100),1
+579,Empire Restaurant,2.8,2655,3000.0,1,No,No,MG Road,Bakery,Pubs and bars,Salad,Desserts,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+580,Resto_289,3.8,1491,1500.0,1,No,Yes,HSR Layout,Quick Service Restaurant,Buffet,Pasta,Beverages,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+581,Resto_671,2.5,1179,3000.0,4,No,Yes,Whitefield,Bakery,Dine-out,Dosa,"Italian, South Indian, Continental, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+582,Nandhana Palace,3.5,2063,200.0,5,No,Yes,Koramangala,Cafe,Cafes,Steak,"Continental, South Indian, Fast Food, North Indian, Desserts",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+583,Resto_74,3.9,1989,1200.0,3,Yes,Yes,Marathahalli,Bakery,Buffet,Salad,"Italian, Beverages, Chinese",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+584,Leon Grill,3.7,1374,1200.0,3,No,Yes,Indiranagar,Casual Dining,Buffet,Burgers,"South Indian, Mexican, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+585,Leon Grill,3.5,949,600.0,1,Yes,No,Indiranagar,Pub,Dine-out,Steak,Fast Food,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+586,Resto_171,4.1,977,400.0,1,Yes,No,Koramangala,Cafe,Pubs and bars,Dosa,Mexican,True,False,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Single Cuisine,1,High (500–1K),3
+587,Resto_155,2.4,1571,1000.0,4,Yes,No,MG Road,Cafe,Buffet,Salad,"Beverages, South Indian, Fast Food, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+588,Nandhana Palace,3.5,507,1000.0,1,Yes,No,Koramangala,Bar,Drinks & nightlife,Salad,Desserts,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+589,Onesta,4.7,221,1200.0,2,No,Yes,JP Nagar,Quick Service Restaurant,Delivery,Biryani,"Mexican, Continental",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+590,Leon Grill,4.3,2857,3000.0,1,Yes,Yes,JP Nagar,Pub,Buffet,Salad,Thai,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+591,Resto_29,3.5,2567,1200.0,4,Yes,No,HSR Layout,Quick Service Restaurant,Dine-out,Pasta,"Chinese, Continental, Italian, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+592,Resto_633,4.5,1885,400.0,1,Yes,No,Koramangala,Casual Dining,Buffet,Dosa,Continental,True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+593,Leon Grill,3.0,1630,1000.0,4,No,No,Jayanagar,Bar,Delivery,Steak,"Desserts, Mexican, Italian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+594,Resto_428,4.8,2433,2000.0,1,No,No,Koramangala,Quick Service Restaurant,Delivery,Burgers,Fast Food,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+595,Resto_792,2.3,2797,600.0,5,Yes,No,Jayanagar,Pub,Pubs and bars,Salad,"South Indian, Chinese, Desserts, Beverages, Continental",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+596,Resto_796,3.1,1440,1200.0,4,Yes,Yes,Koramangala,Bar,Delivery,Burgers,"Beverages, Fast Food, South Indian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+597,Resto_106,2.1,1573,800.0,2,No,Yes,MG Road,Cafe,Cafes,Salad,"Thai, Fast Food",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+598,KFC,2.7,190,3000.0,4,Yes,Yes,Indiranagar,Fine Dining,Pubs and bars,Pizza,"South Indian, Italian, Continental, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+599,Resto_276,3.2,391,400.0,5,No,Yes,Indiranagar,Bakery,Pubs and bars,Pizza,"North Indian, Fast Food, Mexican, Continental, Beverages",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+600,Resto_293,3.6,432,600.0,4,Yes,Yes,JP Nagar,Fine Dining,Pubs and bars,Sushi,"Mexican, Chinese, South Indian, Fast Food",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+601,Resto_909,4.5,1898,200.0,5,No,Yes,HSR Layout,Quick Service Restaurant,Drinks & nightlife,Steak,"Italian, Desserts, Continental, South Indian, Thai",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+602,KFC,3.5,2750,2000.0,5,No,No,Jayanagar,Casual Dining,Buffet,Steak,"South Indian, Desserts, Italian, Thai, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+603,Leon Grill,3.9,1268,1500.0,5,No,No,JP Nagar,Bakery,Delivery,Biryani,"Italian, Chinese, Desserts, South Indian, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+604,Burger King,4.1,652,1200.0,5,Yes,Yes,Indiranagar,Bakery,Cafes,Salad,"Desserts, Fast Food, South Indian, Continental, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+605,McDonald's,3.6,2206,1500.0,5,Yes,Yes,Marathahalli,Pub,Dine-out,Pizza,"Italian, Mexican, Chinese, Continental, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+606,Onesta,2.5,331,200.0,2,Yes,No,Marathahalli,Quick Service Restaurant,Buffet,Pasta,"Thai, North Indian",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Medium (100–500),2
+607,Resto_356,4.4,1840,1500.0,3,No,No,Koramangala,Casual Dining,Pubs and bars,Salad,"North Indian, Thai, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+608,Resto_234,2.6,1814,800.0,3,Yes,Yes,HSR Layout,Fine Dining,Dine-out,Pizza,"Fast Food, Beverages, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+609,Leon Grill,4.5,546,1200.0,5,No,No,Whitefield,Cafe,Delivery,Burgers,"Thai, Continental, Italian, North Indian, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+610,Resto_813,3.6,1923,2000.0,2,Yes,No,Whitefield,Fine Dining,Cafes,Pasta,"Chinese, South Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+611,Pizza Hut,2.9,1851,3000.0,3,Yes,No,Koramangala,Casual Dining,Buffet,Salad,"Continental, Chinese, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+612,Burger King,3.1,2412,800.0,2,Yes,No,Indiranagar,Bakery,Buffet,Dosa,"Continental, Desserts",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+613,Burger King,3.7,2120,800.0,1,Yes,Yes,Jayanagar,Quick Service Restaurant,Pubs and bars,Biryani,Continental,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+614,Leon Grill,2.4,668,1000.0,3,No,No,Koramangala,Quick Service Restaurant,Pubs and bars,Burgers,"Mexican, Thai, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+615,Onesta,3.6,1210,1500.0,1,No,No,Indiranagar,Cafe,Pubs and bars,Burgers,Continental,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+616,Onesta,3.1,171,200.0,2,No,No,Koramangala,Bakery,Cafes,Sushi,"North Indian, Thai",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Medium (100–500),2
+617,Resto_971,2.2,887,800.0,4,No,No,Koramangala,Pub,Delivery,Sushi,"Mexican, Chinese, South Indian, Fast Food",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+618,Resto_628,2.6,2429,200.0,4,No,Yes,Indiranagar,Casual Dining,Drinks & nightlife,Sushi,"Continental, North Indian, Mexican, South Indian",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+619,Resto_666,4.9,2359,200.0,2,Yes,No,Marathahalli,Fine Dining,Buffet,Dosa,"South Indian, Desserts",True,False,Excellent (4.5+),4,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+620,Burger King,3.2,667,600.0,2,No,No,Jayanagar,Pub,Pubs and bars,Pizza,"Desserts, Fast Food",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+621,Burger King,4.5,566,2500.0,3,No,No,Marathahalli,Fine Dining,Drinks & nightlife,Sushi,"Beverages, Thai, Continental",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+622,McDonald's,3.6,1255,1000.0,3,No,No,Jayanagar,Bar,Drinks & nightlife,Pasta,"Italian, Desserts, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+623,Resto_636,3.3,227,2500.0,4,No,Yes,Indiranagar,Quick Service Restaurant,Cafes,Pizza,"Desserts, South Indian, Italian, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+624,Resto_117,3.4,2790,800.0,5,Yes,No,Jayanagar,Casual Dining,Drinks & nightlife,Sushi,"South Indian, Mexican, Desserts, Italian, Thai",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+625,Resto_562,2.6,475,400.0,3,Yes,Yes,Koramangala,Fine Dining,Cafes,Pasta,"Fast Food, Thai, Beverages",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+626,Pizza Hut,4.2,1391,1000.0,4,No,No,Marathahalli,Fine Dining,Drinks & nightlife,Burgers,"Fast Food, North Indian, Desserts, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+627,Pizza Hut,2.1,2568,1000.0,3,Yes,No,Whitefield,Fine Dining,Cafes,Pasta,"Desserts, Italian, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+628,Resto_769,3.5,1725,400.0,3,No,No,Marathahalli,Bakery,Pubs and bars,Burgers,"South Indian, Continental, North Indian",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+629,McDonald's,4.6,2981,600.0,4,Yes,No,Whitefield,Casual Dining,Dine-out,Salad,"Mexican, Italian, Continental, Thai",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+630,Resto_654,3.1,346,1500.0,5,Yes,No,Koramangala,Quick Service Restaurant,Cafes,Burgers,"Mexican, Desserts, North Indian, Fast Food, Italian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+631,Nandhana Palace,3.9,826,1200.0,4,No,No,Whitefield,Cafe,Cafes,Pizza,"Continental, Italian, Beverages, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+632,Resto_377,2.8,718,1200.0,2,Yes,Yes,Jayanagar,Cafe,Drinks & nightlife,Dosa,"Chinese, North Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+633,Resto_817,2.1,2556,1500.0,5,No,Yes,Koramangala,Fine Dining,Drinks & nightlife,Steak,"North Indian, Continental, Mexican, Chinese, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+634,Resto_736,4.7,2655,400.0,5,No,No,Jayanagar,Bar,Dine-out,Burgers,"Desserts, South Indian, Fast Food, Italian, North Indian",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+635,KFC,3.8,2538,800.0,2,Yes,No,MG Road,Cafe,Dine-out,Steak,"North Indian, Chinese",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+636,Leon Grill,2.4,1432,1500.0,4,No,Yes,Whitefield,Fine Dining,Pubs and bars,Pasta,"South Indian, Chinese, Continental, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+637,Empire Restaurant,3.2,1992,1500.0,5,Yes,Yes,Koramangala,Bar,Buffet,Sushi,"North Indian, Beverages, Thai, Fast Food, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+638,Resto_826,3.3,1651,1500.0,4,No,No,Marathahalli,Bar,Drinks & nightlife,Pasta,"Desserts, South Indian, Beverages, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+639,Resto_484,4.8,2002,3000.0,1,No,Yes,HSR Layout,Fine Dining,Pubs and bars,Steak,Desserts,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+640,Leon Grill,4.8,2783,2500.0,3,No,Yes,Koramangala,Quick Service Restaurant,Pubs and bars,Salad,"North Indian, Continental, Beverages",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+641,KFC,4.0,691,600.0,5,Yes,No,Koramangala,Bakery,Pubs and bars,Biryani,"Mexican, Continental, South Indian, North Indian, Desserts",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+642,Resto_638,4.4,606,1000.0,4,No,Yes,Koramangala,Quick Service Restaurant,Drinks & nightlife,Biryani,"Chinese, Mexican, North Indian, Continental",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+643,Empire Restaurant,4.0,941,1000.0,5,No,Yes,MG Road,Fine Dining,Pubs and bars,Pizza,"Continental, Beverages, Fast Food, Thai, Chinese",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+644,Resto_937,4.1,802,200.0,2,Yes,Yes,HSR Layout,Cafe,Delivery,Pasta,"Continental, Desserts",True,False,Good (4.0–4.4),3,Budget (<₹300),1,Dual Cuisine,2,High (500–1K),3
+645,Resto_657,4.2,1211,1000.0,4,No,Yes,JP Nagar,Pub,Drinks & nightlife,Pizza,"North Indian, Continental, Thai, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+646,Empire Restaurant,3.4,446,2500.0,2,No,Yes,Whitefield,Quick Service Restaurant,Delivery,Burgers,"Chinese, Fast Food",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+647,Nandhana Palace,4.0,463,600.0,5,Yes,Yes,Marathahalli,Bakery,Dine-out,Pizza,"South Indian, North Indian, Fast Food, Continental, Chinese",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+648,Resto_956,4.8,2506,2500.0,3,No,Yes,Marathahalli,Bar,Delivery,Biryani,"Mexican, Chinese, Desserts",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+649,Pizza Hut,4.5,1953,2000.0,2,Yes,No,MG Road,Quick Service Restaurant,Pubs and bars,Burgers,"Desserts, Italian",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+650,KFC,4.5,2362,1500.0,5,No,Yes,HSR Layout,Bakery,Drinks & nightlife,Dosa,"Italian, North Indian, Mexican, Chinese, Continental",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+651,Leon Grill,3.0,1746,200.0,4,Yes,Yes,Marathahalli,Cafe,Buffet,Salad,"South Indian, Fast Food, Mexican, Italian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+652,Nandhana Palace,3.1,1133,800.0,1,Yes,Yes,Indiranagar,Quick Service Restaurant,Delivery,Biryani,Fast Food,False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+653,Nandhana Palace,3.9,2515,3000.0,5,No,No,Jayanagar,Bar,Drinks & nightlife,Salad,"South Indian, Desserts, Fast Food, Chinese, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+654,Leon Grill,4.5,508,800.0,2,Yes,No,Jayanagar,Quick Service Restaurant,Delivery,Dosa,"South Indian, Thai",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+655,Nandhana Palace,3.2,1356,400.0,2,No,No,Whitefield,Casual Dining,Cafes,Steak,"South Indian, Desserts",False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Dual Cuisine,2,Very High (1K+),4
+656,KFC,3.1,1043,400.0,5,Yes,Yes,Indiranagar,Quick Service Restaurant,Dine-out,Dosa,"Continental, Mexican, North Indian, Desserts, Fast Food",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+657,Onesta,3.8,813,2000.0,1,No,Yes,HSR Layout,Pub,Dine-out,Sushi,Italian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+658,Resto_108,2.8,1498,200.0,1,Yes,No,MG Road,Quick Service Restaurant,Buffet,Sushi,Mexican,False,False,Below Average (<3.0),1,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+659,Resto_455,2.1,585,600.0,5,No,No,Jayanagar,Bar,Delivery,Biryani,"Mexican, North Indian, Continental, South Indian, Chinese",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+660,Resto_926,2.4,2966,2500.0,3,Yes,No,Indiranagar,Bar,Pubs and bars,Burgers,"Thai, Mexican, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+661,Pizza Hut,4.6,2266,800.0,3,Yes,Yes,Jayanagar,Quick Service Restaurant,Drinks & nightlife,Salad,"Fast Food, Italian, Thai",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+662,McDonald's,4.1,1730,3000.0,2,Yes,Yes,HSR Layout,Quick Service Restaurant,Delivery,Steak,"Mexican, South Indian",True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+663,KFC,2.4,2990,400.0,4,Yes,Yes,MG Road,Quick Service Restaurant,Pubs and bars,Biryani,"Thai, South Indian, Italian, Beverages",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+664,Empire Restaurant,4.1,2771,800.0,4,No,Yes,Indiranagar,Pub,Pubs and bars,Burgers,"North Indian, Fast Food, Chinese, Desserts",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+665,Nandhana Palace,3.4,1369,2500.0,1,No,Yes,Whitefield,Casual Dining,Drinks & nightlife,Sushi,North Indian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+666,Empire Restaurant,3.6,2161,800.0,2,Yes,Yes,Marathahalli,Bar,Cafes,Pasta,"Thai, Continental",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+667,Resto_332,3.8,1488,200.0,3,Yes,Yes,MG Road,Cafe,Cafes,Sushi,"Thai, Desserts, Beverages",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+668,Resto_919,3.2,107,2500.0,2,No,No,Whitefield,Quick Service Restaurant,Delivery,Sushi,"Chinese, South Indian",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+669,Burger King,4.3,336,1000.0,1,Yes,Yes,Marathahalli,Bar,Drinks & nightlife,Pasta,Mexican,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+670,Pizza Hut,4.1,1508,600.0,5,No,Yes,HSR Layout,Pub,Delivery,Sushi,"Beverages, South Indian, Continental, Fast Food, Thai",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+671,Empire Restaurant,4.5,2907,1000.0,4,Yes,Yes,Whitefield,Fine Dining,Pubs and bars,Burgers,"Italian, Continental, North Indian, Thai",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+672,Burger King,2.6,1146,600.0,4,Yes,Yes,Whitefield,Casual Dining,Pubs and bars,Pasta,"Desserts, Fast Food, Continental, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+673,Nandhana Palace,3.8,729,600.0,3,No,Yes,MG Road,Pub,Drinks & nightlife,Dosa,"Fast Food, South Indian, Mexican",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+674,Resto_528,4.0,1959,600.0,3,Yes,No,HSR Layout,Bakery,Pubs and bars,Burgers,"Mexican, North Indian, Thai",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+675,Burger King,2.2,1756,800.0,2,No,No,HSR Layout,Pub,Pubs and bars,Dosa,"Beverages, South Indian",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+676,Burger King,2.6,1147,1000.0,3,Yes,No,Koramangala,Bakery,Delivery,Sushi,"South Indian, North Indian, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+677,Resto_548,2.0,1764,2500.0,1,No,Yes,Marathahalli,Cafe,Cafes,Pizza,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+678,Leon Grill,3.8,1174,1000.0,2,Yes,No,Marathahalli,Casual Dining,Drinks & nightlife,Dosa,"Beverages, Chinese",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+679,Burger King,4.3,1887,1200.0,4,No,Yes,Koramangala,Bakery,Pubs and bars,Biryani,"North Indian, Italian, South Indian, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+680,Nandhana Palace,3.9,818,600.0,2,Yes,No,Whitefield,Bar,Buffet,Burgers,"Continental, Fast Food",False,False,Average (3.0–3.9),2,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+681,Empire Restaurant,4.5,1514,1200.0,1,No,No,MG Road,Quick Service Restaurant,Dine-out,Pizza,Continental,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+682,Nandhana Palace,2.9,782,2000.0,5,No,No,HSR Layout,Casual Dining,Cafes,Steak,"Thai, Desserts, Continental, Beverages, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+683,Onesta,3.2,30,1500.0,2,No,No,Marathahalli,Bar,Delivery,Biryani,"Beverages, Continental",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Low (<100),1
+684,Onesta,3.1,973,600.0,3,No,No,Marathahalli,Pub,Dine-out,Burgers,"Thai, Desserts, Beverages",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+685,KFC,4.6,268,200.0,3,Yes,No,Whitefield,Casual Dining,Drinks & nightlife,Steak,"South Indian, North Indian, Thai",True,True,Excellent (4.5+),4,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+686,Resto_554,3.1,2150,1500.0,2,Yes,Yes,Whitefield,Fine Dining,Pubs and bars,Steak,"Italian, Thai",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+687,Empire Restaurant,3.9,26,200.0,2,Yes,Yes,MG Road,Cafe,Delivery,Sushi,"Chinese, South Indian",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Low (<100),1
+688,Burger King,3.0,2684,3000.0,3,No,No,Koramangala,Bar,Dine-out,Burgers,"South Indian, Thai, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+689,Onesta,3.6,1862,2500.0,3,No,No,Indiranagar,Quick Service Restaurant,Cafes,Salad,"Thai, Chinese, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+690,Empire Restaurant,2.5,2403,1500.0,1,No,No,JP Nagar,Pub,Dine-out,Pizza,Mexican,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+691,KFC,4.5,1816,2500.0,5,No,No,Whitefield,Quick Service Restaurant,Cafes,Sushi,"Continental, Italian, Fast Food, South Indian, Thai",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+692,Onesta,2.7,1889,1500.0,5,No,No,Marathahalli,Pub,Buffet,Pasta,"Chinese, Fast Food, Mexican, Thai, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+693,KFC,2.7,1616,1000.0,4,Yes,No,Whitefield,Pub,Pubs and bars,Biryani,"Beverages, Continental, Italian, Desserts",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+694,Leon Grill,3.7,1524,1200.0,3,No,No,Marathahalli,Quick Service Restaurant,Dine-out,Dosa,"South Indian, Desserts, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+695,Nandhana Palace,4.5,2415,2000.0,2,No,No,Whitefield,Pub,Pubs and bars,Dosa,"Beverages, Chinese",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+696,KFC,3.0,1699,200.0,2,Yes,Yes,Indiranagar,Pub,Cafes,Sushi,"Fast Food, Beverages",False,False,Average (3.0–3.9),2,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+697,Resto_927,3.9,2712,200.0,4,No,No,HSR Layout,Bakery,Delivery,Biryani,"Continental, Mexican, North Indian, South Indian",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+698,Resto_752,3.7,1859,1500.0,4,No,Yes,MG Road,Casual Dining,Cafes,Sushi,"Fast Food, Continental, North Indian, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+699,Leon Grill,3.3,2079,1000.0,3,No,Yes,HSR Layout,Pub,Pubs and bars,Steak,"Fast Food, Desserts, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+700,Resto_448,3.3,840,400.0,3,No,Yes,Marathahalli,Fine Dining,Pubs and bars,Steak,"Mexican, Italian, Continental",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+701,Onesta,2.8,1844,3000.0,2,Yes,Yes,MG Road,Cafe,Pubs and bars,Pizza,"Fast Food, North Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+702,Resto_379,2.8,2349,200.0,5,No,No,Jayanagar,Bar,Delivery,Dosa,"Desserts, Thai, Chinese, Beverages, Italian",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+703,Pizza Hut,4.9,1399,3000.0,5,No,No,HSR Layout,Bakery,Cafes,Pasta,"Thai, North Indian, South Indian, Fast Food, Beverages",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+704,Empire Restaurant,3.0,243,3000.0,5,No,No,Jayanagar,Cafe,Delivery,Sushi,"Thai, North Indian, Italian, Desserts, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+705,Resto_282,2.8,512,400.0,1,Yes,Yes,Marathahalli,Fine Dining,Drinks & nightlife,Burgers,Italian,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,High (500–1K),3
+706,KFC,4.5,717,1000.0,2,Yes,No,Marathahalli,Fine Dining,Buffet,Burgers,"Thai, South Indian",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+707,Burger King,2.1,1995,1500.0,1,No,No,HSR Layout,Bar,Buffet,Salad,Italian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+708,Onesta,4.8,1140,1200.0,3,Yes,Yes,Jayanagar,Casual Dining,Pubs and bars,Salad,"South Indian, Fast Food, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+709,KFC,4.3,1133,1500.0,4,No,No,Koramangala,Pub,Drinks & nightlife,Pasta,"South Indian, Continental, Beverages, North Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+710,Onesta,3.7,999,400.0,3,No,No,JP Nagar,Cafe,Drinks & nightlife,Steak,"Italian, Desserts, Thai",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+711,Onesta,3.8,1652,1200.0,4,Yes,Yes,MG Road,Bakery,Delivery,Burgers,"North Indian, Fast Food, Italian, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+712,McDonald's,3.8,373,1200.0,5,Yes,Yes,Jayanagar,Bakery,Cafes,Steak,"Mexican, Chinese, Beverages, South Indian, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+713,Pizza Hut,4.7,1804,600.0,3,No,Yes,Marathahalli,Bar,Delivery,Dosa,"Mexican, Beverages, Fast Food",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+714,Leon Grill,2.4,1191,3000.0,4,Yes,No,JP Nagar,Pub,Delivery,Salad,"North Indian, Mexican, Italian, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+715,Empire Restaurant,4.9,683,3000.0,1,No,Yes,JP Nagar,Cafe,Dine-out,Steak,South Indian,True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+716,Resto_360,2.0,1994,400.0,1,Yes,No,Indiranagar,Casual Dining,Pubs and bars,Steak,South Indian,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+717,Resto_161,3.1,309,3000.0,5,Yes,No,Indiranagar,Bakery,Pubs and bars,Salad,"Continental, Thai, Desserts, Italian, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+718,Empire Restaurant,4.8,303,3000.0,4,No,Yes,JP Nagar,Cafe,Cafes,Biryani,"South Indian, Chinese, Beverages, Fast Food",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+719,Empire Restaurant,2.4,39,1500.0,3,No,Yes,Marathahalli,Bar,Drinks & nightlife,Dosa,"Thai, Italian, Mexican",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+720,Burger King,4.9,2228,200.0,1,Yes,No,Koramangala,Pub,Pubs and bars,Burgers,Fast Food,True,False,Excellent (4.5+),4,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+721,Pizza Hut,2.5,376,800.0,2,No,Yes,MG Road,Cafe,Cafes,Salad,"Mexican, North Indian",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Medium (100–500),2
+722,Empire Restaurant,2.2,837,1200.0,2,Yes,No,Whitefield,Cafe,Dine-out,Steak,"Continental, Fast Food",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+723,McDonald's,4.3,1771,2000.0,5,Yes,No,Indiranagar,Bar,Pubs and bars,Burgers,"Mexican, Italian, South Indian, Chinese, Continental",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+724,Pizza Hut,4.1,2753,400.0,4,Yes,No,Jayanagar,Cafe,Pubs and bars,Pizza,"South Indian, Continental, Thai, North Indian",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+725,Pizza Hut,3.9,2094,1500.0,2,Yes,No,Jayanagar,Bakery,Drinks & nightlife,Pizza,"Thai, Mexican",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+726,Resto_347,3.8,1768,3000.0,3,Yes,Yes,Whitefield,Quick Service Restaurant,Buffet,Burgers,"Continental, Chinese, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+727,Resto_454,4.7,1512,1000.0,4,No,Yes,Indiranagar,Pub,Drinks & nightlife,Pizza,"Chinese, Fast Food, Thai, Continental",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+728,Onesta,4.0,250,600.0,5,Yes,No,Marathahalli,Cafe,Pubs and bars,Pizza,"North Indian, Chinese, South Indian, Beverages, Desserts",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+729,KFC,3.8,161,1000.0,5,Yes,No,Indiranagar,Cafe,Dine-out,Burgers,"Beverages, Italian, Desserts, Chinese, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+730,Resto_178,3.5,2870,400.0,1,Yes,Yes,JP Nagar,Bakery,Buffet,Pizza,Fast Food,False,False,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+731,KFC,4.4,1378,1200.0,1,No,Yes,Indiranagar,Fine Dining,Pubs and bars,Salad,Chinese,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+732,McDonald's,2.6,2695,1000.0,5,Yes,No,Whitefield,Fine Dining,Pubs and bars,Pizza,"Thai, North Indian, Chinese, Desserts, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+733,Resto_787,2.2,260,3000.0,2,No,Yes,MG Road,Fine Dining,Delivery,Pasta,"Italian, Fast Food",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Medium (100–500),2
+734,Resto_818,2.4,1418,1000.0,2,No,No,Whitefield,Pub,Pubs and bars,Pizza,"Desserts, Continental",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+735,Pizza Hut,3.9,728,2500.0,1,No,Yes,JP Nagar,Fine Dining,Cafes,Dosa,Thai,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+736,McDonald's,3.3,2035,3000.0,5,Yes,No,Indiranagar,Bar,Pubs and bars,Pizza,"Italian, Continental, Beverages, North Indian, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+737,Resto_604,2.3,888,600.0,2,Yes,Yes,Koramangala,Quick Service Restaurant,Delivery,Burgers,"Italian, Chinese",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+738,Leon Grill,2.5,1611,1000.0,3,Yes,No,JP Nagar,Casual Dining,Buffet,Pizza,"Beverages, Desserts, Chinese",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+739,Leon Grill,3.1,712,3000.0,5,Yes,No,Whitefield,Bakery,Cafes,Salad,"North Indian, Continental, Beverages, Chinese, Italian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+740,McDonald's,2.1,36,1500.0,3,No,Yes,Marathahalli,Casual Dining,Buffet,Dosa,"Desserts, Beverages, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+741,Burger King,3.6,1778,600.0,5,Yes,Yes,JP Nagar,Casual Dining,Buffet,Pizza,"South Indian, Mexican, Thai, Continental, Desserts",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+742,KFC,2.9,1557,2500.0,1,Yes,No,Koramangala,Quick Service Restaurant,Drinks & nightlife,Steak,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+743,Nandhana Palace,3.4,827,2500.0,2,Yes,No,Jayanagar,Casual Dining,Cafes,Sushi,"Italian, Mexican",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,High (500–1K),3
+744,Pizza Hut,3.7,315,600.0,5,Yes,No,Marathahalli,Bakery,Buffet,Pizza,"Thai, North Indian, Desserts, Mexican, Continental",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+745,Resto_587,4.5,2740,400.0,4,No,Yes,Indiranagar,Quick Service Restaurant,Cafes,Steak,"Desserts, Beverages, Fast Food, North Indian",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+746,KFC,2.4,1728,2000.0,2,Yes,No,Koramangala,Casual Dining,Dine-out,Burgers,"South Indian, Desserts",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+747,Resto_331,4.4,2920,2000.0,4,No,No,Indiranagar,Bar,Cafes,Salad,"Fast Food, South Indian, Chinese, Mexican",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+748,Pizza Hut,4.3,1270,2500.0,1,Yes,Yes,Jayanagar,Quick Service Restaurant,Cafes,Steak,Thai,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+749,Empire Restaurant,3.4,1357,3000.0,3,No,No,MG Road,Quick Service Restaurant,Pubs and bars,Biryani,"Continental, South Indian, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+750,Resto_300,3.4,811,1000.0,5,No,Yes,Marathahalli,Bakery,Delivery,Pizza,"Italian, Beverages, Fast Food, Chinese, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+751,Onesta,4.2,2079,1200.0,3,Yes,No,Indiranagar,Bar,Buffet,Biryani,"Beverages, Italian, South Indian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+752,Pizza Hut,3.3,967,1500.0,3,Yes,No,JP Nagar,Casual Dining,Delivery,Salad,"Beverages, Thai, North Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+753,McDonald's,2.3,172,800.0,1,No,No,Marathahalli,Cafe,Cafes,Burgers,Italian,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,Medium (100–500),2
+754,Resto_481,2.6,1163,600.0,3,No,Yes,Jayanagar,Cafe,Delivery,Dosa,"South Indian, Thai, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+755,Resto_323,2.9,2075,1200.0,1,No,No,JP Nagar,Bar,Dine-out,Pasta,Chinese,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+756,Resto_904,2.2,1362,1500.0,2,No,Yes,JP Nagar,Pub,Cafes,Burgers,"Desserts, Mexican",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+757,Nandhana Palace,2.3,841,400.0,3,Yes,Yes,JP Nagar,Cafe,Dine-out,Sushi,"Desserts, Beverages, Fast Food",False,True,Below Average (<3.0),1,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,High (500–1K),3
+758,Empire Restaurant,2.4,2408,1500.0,5,No,Yes,Indiranagar,Casual Dining,Dine-out,Biryani,"Chinese, Continental, Thai, Italian, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+759,Burger King,2.8,307,400.0,1,Yes,Yes,MG Road,Pub,Drinks & nightlife,Biryani,Mexican,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,Medium (100–500),2
+760,Resto_275,2.8,1095,600.0,4,Yes,No,MG Road,Quick Service Restaurant,Pubs and bars,Pasta,"Thai, Beverages, Desserts, Italian",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+761,KFC,3.8,578,1000.0,5,Yes,No,Koramangala,Bakery,Cafes,Biryani,"Beverages, North Indian, Continental, Chinese, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+762,KFC,2.1,1151,1000.0,1,No,Yes,JP Nagar,Cafe,Cafes,Burgers,Fast Food,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+763,Pizza Hut,2.8,487,800.0,1,No,Yes,Jayanagar,Cafe,Dine-out,Dosa,Beverages,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,Medium (100–500),2
+764,Onesta,4.0,727,1500.0,5,No,Yes,Koramangala,Bar,Pubs and bars,Dosa,"Desserts, North Indian, South Indian, Chinese, Beverages",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+765,Empire Restaurant,4.0,1546,3000.0,4,Yes,Yes,Koramangala,Fine Dining,Dine-out,Biryani,"Thai, North Indian, Chinese, Fast Food",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+766,McDonald's,2.5,2047,1200.0,3,No,No,Indiranagar,Quick Service Restaurant,Pubs and bars,Pizza,"Fast Food, Beverages, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+767,Resto_34,2.6,83,3000.0,2,Yes,Yes,Jayanagar,Cafe,Drinks & nightlife,Dosa,"Desserts, Chinese",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Low (<100),1
+768,Resto_267,2.6,1022,400.0,1,Yes,No,JP Nagar,Cafe,Buffet,Biryani,Chinese,False,False,Below Average (<3.0),1,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+769,Pizza Hut,4.1,2414,3000.0,1,No,Yes,Indiranagar,Cafe,Drinks & nightlife,Steak,Fast Food,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+770,Resto_431,4.4,2514,800.0,4,No,Yes,Jayanagar,Bakery,Buffet,Salad,"Chinese, North Indian, Thai, Italian",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+771,Resto_880,4.6,1554,1500.0,5,No,Yes,Marathahalli,Casual Dining,Delivery,Steak,"Italian, Chinese, Desserts, Thai, North Indian",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+772,Leon Grill,4.3,1498,1200.0,4,Yes,No,Indiranagar,Bar,Pubs and bars,Steak,"North Indian, Continental, Chinese, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+773,Empire Restaurant,2.3,50,2500.0,2,No,No,Indiranagar,Pub,Pubs and bars,Salad,"Fast Food, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Low (<100),1
+774,Nandhana Palace,4.0,963,3000.0,5,Yes,Yes,MG Road,Casual Dining,Dine-out,Dosa,"Italian, North Indian, Chinese, Fast Food, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+775,Resto_694,2.9,213,2500.0,4,Yes,No,Jayanagar,Pub,Cafes,Steak,"Mexican, Desserts, Thai, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+776,Resto_254,3.5,1660,3000.0,3,Yes,No,Koramangala,Fine Dining,Dine-out,Pasta,"Chinese, Italian, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+777,Leon Grill,3.6,2166,1000.0,2,No,Yes,Jayanagar,Fine Dining,Dine-out,Steak,"North Indian, Fast Food",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+778,Onesta,4.4,393,1200.0,4,Yes,No,Jayanagar,Pub,Cafes,Steak,"Thai, Beverages, Fast Food, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+779,Burger King,3.5,1096,200.0,4,Yes,No,Whitefield,Quick Service Restaurant,Drinks & nightlife,Sushi,"Italian, North Indian, Mexican, Beverages",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+780,Leon Grill,2.6,2594,1000.0,4,Yes,No,JP Nagar,Cafe,Dine-out,Sushi,"Thai, Italian, Mexican, Beverages",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+781,Burger King,4.4,1998,400.0,5,No,Yes,MG Road,Pub,Drinks & nightlife,Burgers,"Mexican, North Indian, Chinese, Continental, Thai",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+782,Nandhana Palace,3.0,2431,200.0,5,Yes,No,Indiranagar,Bakery,Cafes,Steak,"Italian, North Indian, Continental, Fast Food, Thai",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+783,McDonald's,2.9,1912,3000.0,1,Yes,Yes,Jayanagar,Bar,Cafes,Steak,Desserts,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+784,McDonald's,2.7,2954,600.0,1,No,No,HSR Layout,Quick Service Restaurant,Pubs and bars,Dosa,Beverages,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+785,Leon Grill,4.8,1098,1500.0,3,No,No,Indiranagar,Quick Service Restaurant,Pubs and bars,Steak,"South Indian, Chinese, Mexican",True,True,Excellent (4.5+),4,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+786,Leon Grill,2.4,421,2500.0,1,No,No,MG Road,Bar,Cafes,Salad,Thai,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+787,Resto_954,4.7,855,800.0,5,Yes,No,JP Nagar,Cafe,Delivery,Pizza,"Continental, Thai, Chinese, Italian, Beverages",True,True,Excellent (4.5+),4,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+788,Nandhana Palace,2.7,1048,600.0,2,Yes,No,Jayanagar,Fine Dining,Delivery,Dosa,"Italian, Desserts",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+789,McDonald's,4.8,1887,400.0,1,Yes,Yes,JP Nagar,Bar,Pubs and bars,Burgers,Fast Food,True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+790,Resto_202,3.2,2644,2500.0,4,No,No,Indiranagar,Cafe,Delivery,Pasta,"Italian, Mexican, Desserts, Beverages",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+791,Onesta,2.4,2133,200.0,5,No,Yes,HSR Layout,Quick Service Restaurant,Delivery,Salad,"Italian, Chinese, Thai, Desserts, Beverages",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+792,Resto_88,2.2,919,600.0,1,No,Yes,Koramangala,Quick Service Restaurant,Pubs and bars,Salad,Thai,False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+793,Nandhana Palace,2.3,304,3000.0,1,Yes,Yes,Jayanagar,Quick Service Restaurant,Delivery,Pizza,South Indian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Medium (100–500),2
+794,Leon Grill,4.1,87,800.0,1,No,No,Whitefield,Cafe,Cafes,Sushi,North Indian,True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Single Cuisine,1,Low (<100),1
+795,Resto_672,2.1,2211,3000.0,4,Yes,Yes,HSR Layout,Casual Dining,Cafes,Pasta,"North Indian, Thai, Italian, South Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+796,Pizza Hut,3.2,19,1000.0,4,Yes,Yes,Whitefield,Cafe,Buffet,Dosa,"Beverages, Chinese, Fast Food, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Low (<100),1
+797,Empire Restaurant,2.9,1476,1500.0,2,Yes,No,Koramangala,Bar,Buffet,Dosa,"Chinese, Italian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+798,Resto_464,2.5,246,800.0,5,No,No,Marathahalli,Quick Service Restaurant,Delivery,Dosa,"Continental, Mexican, Thai, Beverages, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+799,Resto_675,2.8,620,600.0,2,No,Yes,Marathahalli,Bar,Delivery,Burgers,"Desserts, Continental",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+800,Leon Grill,3.4,2964,400.0,4,No,No,Marathahalli,Bakery,Buffet,Salad,"South Indian, Desserts, North Indian, Fast Food",False,True,Average (3.0–3.9),2,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
+801,Onesta,2.0,312,200.0,2,Yes,No,Indiranagar,Pub,Delivery,Pizza,"Italian, Mexican",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Medium (100–500),2
+802,Onesta,4.3,1354,1200.0,4,Yes,No,Jayanagar,Fine Dining,Buffet,Pasta,"Continental, South Indian, North Indian, Thai",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+803,Nandhana Palace,3.0,557,800.0,4,No,Yes,Jayanagar,Casual Dining,Buffet,Pasta,"Desserts, Italian, South Indian, Mexican",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+804,Leon Grill,2.9,2855,1500.0,2,No,Yes,Whitefield,Quick Service Restaurant,Buffet,Biryani,"Fast Food, Beverages",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+805,Resto_507,2.6,1539,3000.0,1,Yes,No,HSR Layout,Fine Dining,Dine-out,Sushi,Italian,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+806,Resto_374,2.2,674,800.0,2,Yes,No,Whitefield,Casual Dining,Cafes,Dosa,"Desserts, South Indian",False,False,Below Average (<3.0),1,Premium (₹600–1000),3,Dual Cuisine,2,High (500–1K),3
+807,Leon Grill,4.7,1986,600.0,1,No,No,HSR Layout,Casual Dining,Dine-out,Pizza,North Indian,True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Single Cuisine,1,Very High (1K+),4
+808,KFC,4.3,584,1500.0,1,Yes,Yes,HSR Layout,Fine Dining,Dine-out,Burgers,Chinese,True,False,Good (4.0–4.4),3,Luxury (₹1000+),4,Single Cuisine,1,High (500–1K),3
+809,Resto_72,3.7,1757,1000.0,3,No,Yes,Koramangala,Pub,Dine-out,Biryani,"North Indian, South Indian, Continental",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+810,Resto_717,3.4,1503,1000.0,3,No,Yes,Koramangala,Pub,Dine-out,Dosa,"Continental, Mexican, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+811,Resto_326,2.8,355,2500.0,3,No,No,Marathahalli,Cafe,Delivery,Sushi,"Desserts, Continental, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+812,Leon Grill,4.0,671,1000.0,5,Yes,Yes,Marathahalli,Quick Service Restaurant,Drinks & nightlife,Biryani,"Beverages, Continental, South Indian, Desserts, Chinese",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,High (500–1K),3
+813,McDonald's,3.3,2735,3000.0,3,No,Yes,Whitefield,Quick Service Restaurant,Drinks & nightlife,Steak,"Fast Food, North Indian, South Indian",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+814,Onesta,2.1,328,600.0,3,No,No,Jayanagar,Casual Dining,Delivery,Steak,"Mexican, Chinese, Desserts",False,True,Below Average (<3.0),1,Premium (₹600–1000),3,Multi Cuisine (3+),3,Medium (100–500),2
+815,Burger King,3.9,2402,2500.0,5,No,Yes,Koramangala,Cafe,Pubs and bars,Pizza,"South Indian, Italian, Thai, Fast Food, Mexican",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+816,Resto_274,3.1,1173,1500.0,2,No,No,Marathahalli,Fine Dining,Delivery,Pizza,"South Indian, Thai",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+817,McDonald's,4.7,2607,800.0,2,No,Yes,Marathahalli,Casual Dining,Dine-out,Dosa,"South Indian, North Indian",True,False,Excellent (4.5+),4,Premium (₹600–1000),3,Dual Cuisine,2,Very High (1K+),4
+818,Leon Grill,3.0,1517,1500.0,2,No,No,Indiranagar,Quick Service Restaurant,Dine-out,Steak,"Desserts, Fast Food",False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+819,Onesta,2.8,1674,2500.0,5,Yes,No,JP Nagar,Fine Dining,Pubs and bars,Dosa,"North Indian, Thai, Chinese, South Indian, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+820,Burger King,4.1,1596,2500.0,3,No,Yes,MG Road,Cafe,Pubs and bars,Dosa,"Chinese, Mexican, Italian",True,True,Good (4.0–4.4),3,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+821,Burger King,4.0,1383,200.0,1,Yes,No,Koramangala,Casual Dining,Drinks & nightlife,Pizza,North Indian,True,False,Good (4.0–4.4),3,Budget (<₹300),1,Single Cuisine,1,Very High (1K+),4
+822,Resto_661,2.7,1334,200.0,4,No,Yes,JP Nagar,Bar,Cafes,Sushi,"Chinese, Mexican, Continental, Fast Food",False,True,Below Average (<3.0),1,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+823,KFC,3.1,432,2000.0,5,No,No,JP Nagar,Pub,Dine-out,Salad,"Beverages, Mexican, Italian, Fast Food, Desserts",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Medium (100–500),2
+824,Resto_613,4.5,1063,400.0,1,No,Yes,Koramangala,Casual Dining,Pubs and bars,Dosa,Continental,True,False,Excellent (4.5+),4,Mid-Range (₹300–600),2,Single Cuisine,1,Very High (1K+),4
+825,Empire Restaurant,4.0,256,400.0,5,Yes,Yes,Indiranagar,Bar,Buffet,Sushi,"South Indian, Thai, Beverages, Chinese, Italian",True,True,Good (4.0–4.4),3,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Medium (100–500),2
+826,Onesta,4.0,715,800.0,5,Yes,No,Marathahalli,Casual Dining,Drinks & nightlife,Sushi,"Desserts, Thai, North Indian, Fast Food, Beverages",True,True,Good (4.0–4.4),3,Premium (₹600–1000),3,Multi Cuisine (3+),3,High (500–1K),3
+827,Burger King,2.4,2291,2500.0,2,No,No,Koramangala,Pub,Dine-out,Salad,"Continental, South Indian",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+828,Resto_595,4.7,406,200.0,1,No,No,Indiranagar,Bar,Cafes,Pizza,Chinese,True,False,Excellent (4.5+),4,Budget (<₹300),1,Single Cuisine,1,Medium (100–500),2
+829,Leon Grill,2.1,2492,2500.0,5,No,Yes,HSR Layout,Fine Dining,Buffet,Salad,"Mexican, South Indian, North Indian, Beverages, Fast Food",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+830,Nandhana Palace,4.2,689,600.0,1,Yes,No,Indiranagar,Fine Dining,Pubs and bars,Burgers,Continental,True,False,Good (4.0–4.4),3,Premium (₹600–1000),3,Single Cuisine,1,High (500–1K),3
+831,Resto_611,3.2,1232,2000.0,3,No,Yes,Whitefield,Quick Service Restaurant,Pubs and bars,Dosa,"Mexican, Chinese, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+832,McDonald's,2.6,1573,200.0,2,No,Yes,Indiranagar,Casual Dining,Pubs and bars,Burgers,"Fast Food, Chinese",False,False,Below Average (<3.0),1,Budget (<₹300),1,Dual Cuisine,2,Very High (1K+),4
+833,Burger King,3.7,1659,200.0,4,No,No,Whitefield,Pub,Delivery,Dosa,"South Indian, Beverages, Desserts, Chinese",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Very High (1K+),4
+834,Nandhana Palace,3.4,2494,1500.0,3,No,Yes,HSR Layout,Bar,Dine-out,Salad,"Beverages, Italian, Thai",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+835,Leon Grill,3.1,290,200.0,5,Yes,No,Indiranagar,Cafe,Dine-out,Biryani,"Continental, Chinese, Beverages, Italian, Desserts",False,True,Average (3.0–3.9),2,Budget (<₹300),1,Multi Cuisine (3+),3,Medium (100–500),2
+836,KFC,3.9,1948,1000.0,3,No,Yes,JP Nagar,Pub,Pubs and bars,Dosa,"South Indian, Beverages, Fast Food",False,True,Average (3.0–3.9),2,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+837,Pizza Hut,2.2,2564,1000.0,3,Yes,No,HSR Layout,Pub,Dine-out,Sushi,"Italian, Beverages, North Indian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+838,Resto_392,4.7,2374,2500.0,2,Yes,Yes,JP Nagar,Quick Service Restaurant,Buffet,Biryani,"Beverages, Italian",True,False,Excellent (4.5+),4,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+839,KFC,2.4,1724,1000.0,2,Yes,Yes,JP Nagar,Casual Dining,Pubs and bars,Salad,"Italian, Desserts",False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Dual Cuisine,2,Very High (1K+),4
+840,Burger King,2.1,1790,1200.0,1,Yes,No,Jayanagar,Bakery,Delivery,Pizza,Beverages,False,False,Below Average (<3.0),1,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+841,Onesta,3.2,2515,600.0,3,Yes,No,Marathahalli,Pub,Delivery,Biryani,"North Indian, Beverages, South Indian",False,True,Average (3.0–3.9),2,Premium (₹600–1000),3,Multi Cuisine (3+),3,Very High (1K+),4
+842,Nandhana Palace,3.3,1396,2000.0,1,No,Yes,JP Nagar,Bar,Pubs and bars,Sushi,Italian,False,False,Average (3.0–3.9),2,Luxury (₹1000+),4,Single Cuisine,1,Very High (1K+),4
+843,Burger King,2.3,1624,1500.0,5,Yes,No,Marathahalli,Quick Service Restaurant,Delivery,Sushi,"South Indian, Mexican, Chinese, Beverages, Italian",False,True,Below Average (<3.0),1,Luxury (₹1000+),4,Multi Cuisine (3+),3,Very High (1K+),4
+844,Onesta,4.7,1768,400.0,5,No,Yes,Jayanagar,Fine Dining,Pubs and bars,Steak,"Mexican, Chinese, Continental, Fast Food, Beverages",True,True,Excellent (4.5+),4,Mid-Range (₹300–600),2,Multi Cuisine (3+),3,Very High (1K+),4
